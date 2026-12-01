@@ -1,0 +1,3083 @@
+{
+  "actual_count": 46,
+  "people": [
+    {
+      "id": "1",
+      "number": 1,
+      "name": "Валерия Эберт",
+      "aliases": [
+        "Вал",
+        "Лера"
+      ],
+      "traits": [
+        "she",
+        "grudge-ex",
+        "gothchat-out",
+        "circles",
+        "binge",
+        "meds",
+        "mourning",
+        "bride",
+        "stamp-pro",
+        "church",
+        "cat-home",
+        "snakes",
+        "dark-joke",
+        "leo-roast",
+        "dasha-ch",
+        "province",
+        "hosp",
+        "grind",
+        "tattooist",
+        "young",
+        "feeder",
+        "cupid"
+      ],
+      "events": [
+        "arbat",
+        "relapse",
+        "govnari",
+        "tree-site",
+        "nov-landing",
+        "forum-exile",
+        "kittens"
+      ]
+    },
+    {
+      "id": "2",
+      "number": 2,
+      "name": "Ешка Мутаборова",
+      "aliases": [
+        "Ешка",
+        "Маша",
+        "Тётя Мотя"
+      ],
+      "traits": [
+        "she",
+        "flirt",
+        "aroma",
+        "bm-ears",
+        "dsbm",
+        "neuro",
+        "promo",
+        "svd-crew",
+        "borsch",
+        "dark-joke",
+        "leo-roast",
+        "stamp-no",
+        "warham",
+        "lifts"
+      ],
+      "events": [
+        "svoboda",
+        "tree-site",
+        "nov-landing",
+        "smena",
+        "borsch-poll",
+        "sd-song",
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "3",
+      "number": 3,
+      "name": "Ли Александр",
+      "aliases": [
+        "Тех",
+        "Саша"
+      ],
+      "traits": [
+        "masc",
+        "host",
+        "grudge-ex",
+        "ring",
+        "lifts",
+        "circle-fan",
+        "sober-life",
+        "no-meds",
+        "cupid",
+        "ex-divorced",
+        "neuro",
+        "edge",
+        "kozhin",
+        "fight-ok",
+        "proof",
+        "kart-ch",
+        "walker",
+        "ex-friendly",
+        "guard-war"
+      ],
+      "events": [
+        "forest-fest",
+        "wednesdays",
+        "svoboda",
+        "smoke-mosh",
+        "govnari",
+        "misha-out",
+        "leo-kick",
+        "tree-site",
+        "nov-landing",
+        "forum-exile",
+        "smena",
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "4",
+      "number": 4,
+      "name": "Дмитрий Олегович Славянин",
+      "aliases": [
+        "ДО",
+        "Дима"
+      ],
+      "traits": [
+        "masc",
+        "sober-life",
+        "six-string",
+        "tube-amp",
+        "stage",
+        "igor-side",
+        "leo-roast",
+        "calm-words",
+        "proof",
+        "collector",
+        "inked",
+        "walker",
+        "elder",
+        "promo",
+        "circle-fan"
+      ],
+      "events": [
+        "svoboda",
+        "govnari",
+        "leo-kick",
+        "tree-site",
+        "nov-landing",
+        "forum-exile",
+        "smena",
+        "sd-song",
+        "aroma-club",
+        "kittens"
+      ]
+    },
+    {
+      "id": "5",
+      "number": 5,
+      "name": "Voeslav",
+      "aliases": [
+        "Воеслав",
+        "Артём"
+      ],
+      "traits": [
+        "masc",
+        "grudge-ex",
+        "gothchat-out",
+        "circle-fan",
+        "binge",
+        "party-hard",
+        "no-meds",
+        "cupid",
+        "flirt",
+        "bm-ears",
+        "neuro",
+        "ds-fan",
+        "edge",
+        "kozhin",
+        "igor-against",
+        "fight-ok",
+        "cancelled",
+        "dasha-ch",
+        "kart-ch",
+        "borsch",
+        "dark-joke",
+        "promo"
+      ],
+      "events": [
+        "forest-fest",
+        "svoboda",
+        "smoke-mosh",
+        "leo-kick",
+        "borsch-poll",
+        "eyes-test"
+      ]
+    },
+    {
+      "id": "6",
+      "number": 6,
+      "name": "Алиса",
+      "traits": [
+        "she",
+        "grudge-ex",
+        "gothchat-out",
+        "circles",
+        "circle-fan",
+        "party-hard",
+        "meds",
+        "shrink",
+        "pill-advice",
+        "mourning",
+        "cupid",
+        "igor-against",
+        "no-fights",
+        "dasha-ch",
+        "grind",
+        "dota",
+        "ex-friendly",
+        "aroma"
+      ],
+      "events": [
+        "forest-fest",
+        "svoboda",
+        "arbat",
+        "relapse",
+        "govnari",
+        "misha-out",
+        "leo-kick",
+        "tree-site",
+        "nov-landing"
+      ]
+    },
+    {
+      "id": "7",
+      "number": 7,
+      "name": "Black Chameleon",
+      "aliases": [
+        "БХ"
+      ],
+      "traits": [
+        "she",
+        "meds",
+        "stamp-pro",
+        "ds-hater",
+        "kozhin",
+        "calm-words",
+        "tutor"
+      ],
+      "events": [
+        "forest-fest",
+        "govnari",
+        "misha-out",
+        "nov-landing"
+      ]
+    },
+    {
+      "id": "8",
+      "number": 8,
+      "name": "Миша Здоровяк Дискотека",
+      "aliases": [
+        "Миша",
+        "Здоровяк"
+      ],
+      "traits": [
+        "masc",
+        "circles",
+        "circle-star",
+        "binge",
+        "party-hard",
+        "meds",
+        "lonely",
+        "kozhin",
+        "fight-ok",
+        "sd-old"
+      ],
+      "events": [
+        "forest-fest",
+        "svoboda",
+        "misha-out",
+        "forum-exile",
+        "sd-song"
+      ]
+    },
+    {
+      "id": "9",
+      "number": 9,
+      "name": "Olga",
+      "aliases": [
+        "Оля"
+      ],
+      "traits": [
+        "she",
+        "meds",
+        "pill-advice",
+        "stamp-no",
+        "cat-home",
+        "calm-words",
+        "warham",
+        "lonely",
+        "borsch"
+      ],
+      "events": [
+        "relapse",
+        "tree-site",
+        "borsch-poll"
+      ]
+    },
+    {
+      "id": "10",
+      "number": 10,
+      "name": "Мент",
+      "aliases": [
+        "Саня"
+      ],
+      "traits": [
+        "masc",
+        "circle-fan",
+        "meds",
+        "flirt",
+        "stage",
+        "kozhin",
+        "fight-ok",
+        "ex-friendly",
+        "lifts",
+        "gothchat-out",
+        "aroma",
+        "borsch"
+      ],
+      "events": [
+        "borsch-poll",
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "11",
+      "number": 11,
+      "name": "༒︎Dein Kuss༒︎",
+      "aliases": [
+        "Слава",
+        "Скай"
+      ],
+      "traits": [
+        "masc",
+        "young",
+        "flirt",
+        "bm-ears",
+        "dsbm",
+        "six-string",
+        "hosp",
+        "grind",
+        "inked"
+      ],
+      "events": [
+        "nov-landing"
+      ]
+    },
+    {
+      "id": "12",
+      "number": 12,
+      "name": "Киселев",
+      "aliases": [
+        "Андрей",
+        "Король"
+      ],
+      "traits": [
+        "masc",
+        "owner",
+        "six-string",
+        "digital-amp",
+        "stage",
+        "promo",
+        "igor-against",
+        "rpg-table",
+        "guard-war",
+        "party-hard"
+      ],
+      "events": [
+        "forest-fest",
+        "svoboda",
+        "smoke-mosh",
+        "leo-kick",
+        "tree-site",
+        "kittens"
+      ]
+    },
+    {
+      "id": "13",
+      "number": 13,
+      "name": "Yaroslav Kolobkov",
+      "aliases": [
+        "Яр"
+      ],
+      "traits": [
+        "masc",
+        "dasha-ch",
+        "rpg-table",
+        "walker"
+      ],
+      "events": [
+        "wednesdays",
+        "forum-exile"
+      ]
+    },
+    {
+      "id": "14",
+      "number": 14,
+      "name": "Kay",
+      "aliases": [
+        "Кей"
+      ],
+      "traits": [
+        "masc",
+        "grudge-ex",
+        "ex-divorced",
+        "lonely",
+        "meds",
+        "cancelled",
+        "proof",
+        "province",
+        "elder",
+        "warham"
+      ],
+      "events": [
+        "nov-landing",
+        "forum-exile"
+      ]
+    },
+    {
+      "id": "15",
+      "number": 15,
+      "name": "Yana Sylph",
+      "aliases": [
+        "Яна"
+      ],
+      "traits": [
+        "she",
+        "wife8",
+        "cupid",
+        "promo",
+        "calm-words",
+        "aroma"
+      ],
+      "events": [
+        "wednesdays",
+        "svoboda",
+        "leo-kick",
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "16",
+      "number": 16,
+      "name": "Рысь 2025",
+      "aliases": [
+        "Рысь",
+        "Ваня"
+      ],
+      "traits": [
+        "masc",
+        "lifts",
+        "circles",
+        "snakes",
+        "edge",
+        "walker"
+      ],
+      "events": [
+        "eyes-test"
+      ]
+    },
+    {
+      "id": "17",
+      "number": 17,
+      "name": "Лео",
+      "aliases": [
+        "СВД",
+        "Лёня"
+      ],
+      "traits": [
+        "masc",
+        "grudge-ex",
+        "gothchat-out",
+        "circles",
+        "binge",
+        "party-hard",
+        "svd-crew",
+        "air-director",
+        "igor-against",
+        "dota",
+        "sd-old"
+      ],
+      "events": [
+        "forest-fest",
+        "svoboda",
+        "govnari",
+        "misha-out",
+        "leo-kick",
+        "smena"
+      ]
+    },
+    {
+      "id": "18",
+      "number": 18,
+      "name": "Станислав Прокофьев",
+      "aliases": [
+        "Стас"
+      ],
+      "traits": [
+        "masc",
+        "shrink",
+        "no-meds",
+        "province",
+        "dark-joke"
+      ],
+      "events": [
+        "forest-fest",
+        "relapse"
+      ]
+    },
+    {
+      "id": "19",
+      "number": 19,
+      "name": "Лисьи лапки",
+      "aliases": [
+        "Лиса"
+      ],
+      "traits": [
+        "she",
+        "kitten-dealer",
+        "cat-home",
+        "meds",
+        "leo-roast"
+      ],
+      "events": [
+        "relapse",
+        "kittens",
+        "eyes-test"
+      ]
+    },
+    {
+      "id": "20",
+      "number": 20,
+      "name": "Вася Шишкин Тиньков",
+      "aliases": [
+        "Вася"
+      ],
+      "traits": [
+        "masc",
+        "lifts",
+        "sd-old"
+      ],
+      "events": [
+        "wednesdays",
+        "sd-song"
+      ]
+    },
+    {
+      "id": "21",
+      "number": 21,
+      "name": "Dmitriy",
+      "aliases": [
+        "Дмитрий"
+      ],
+      "traits": [
+        "masc",
+        "collector",
+        "inked",
+        "calm-words"
+      ],
+      "events": []
+    },
+    {
+      "id": "22",
+      "number": 22,
+      "name": "elderberryblazer Настя девятка",
+      "aliases": [
+        "Настя"
+      ],
+      "traits": [
+        "she",
+        "circles",
+        "party-hard",
+        "binge",
+        "aroma"
+      ],
+      "events": [
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "23",
+      "number": 23,
+      "name": "Гоша",
+      "traits": [
+        "masc",
+        "neuro",
+        "tutor"
+      ],
+      "events": [
+        "wednesdays",
+        "svoboda",
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "24",
+      "number": 24,
+      "name": "A.M.",
+      "aliases": [
+        "Владимир"
+      ],
+      "traits": [
+        "masc",
+        "glutton",
+        "borsch",
+        "walker",
+        "stamp-no"
+      ],
+      "events": [
+        "borsch-poll"
+      ]
+    },
+    {
+      "id": "25",
+      "number": 25,
+      "name": "Вэл",
+      "traits": [
+        "masc",
+        "sd-old"
+      ],
+      "events": [
+        "sd-song"
+      ]
+    },
+    {
+      "id": "26",
+      "number": 26,
+      "name": "Александра Сергеева",
+      "aliases": [
+        "АлСерг"
+      ],
+      "traits": [
+        "she",
+        "wife8",
+        "feeder",
+        "no-fights",
+        "borsch"
+      ],
+      "events": [
+        "borsch-poll",
+        "eyes-test"
+      ]
+    },
+    {
+      "id": "27",
+      "number": 27,
+      "name": "Бабка Сапья",
+      "aliases": [
+        "Сапья"
+      ],
+      "traits": [
+        "she",
+        "kitten-dealer",
+        "cat-home",
+        "promo"
+      ],
+      "events": [
+        "kittens"
+      ]
+    },
+    {
+      "id": "28",
+      "number": 28,
+      "name": "Mira",
+      "aliases": [
+        "Мира"
+      ],
+      "traits": [
+        "she",
+        "hand-code",
+        "promo",
+        "igor-against",
+        "gothchat-out"
+      ],
+      "events": [
+        "tree-site"
+      ]
+    },
+    {
+      "id": "29",
+      "number": 29,
+      "name": "Виктория ГримТрип",
+      "aliases": [
+        "Вика"
+      ],
+      "traits": [
+        "she",
+        "circles",
+        "cat-home",
+        "aroma"
+      ],
+      "events": [
+        "forest-fest",
+        "tree-site",
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "30",
+      "number": 30,
+      "name": "𝕷𝖆𝖈𝖍𝖗𝖎𝖒𝖆𝖊",
+      "aliases": [
+        "Лахримэ"
+      ],
+      "traits": [
+        "she",
+        "ring",
+        "fight-ok",
+        "collector",
+        "province"
+      ],
+      "events": [
+        "svoboda",
+        "smoke-mosh",
+        "eyes-test"
+      ]
+    },
+    {
+      "id": "31",
+      "number": 31,
+      "name": "Cormentor",
+      "aliases": [
+        "Павел",
+        "Корм"
+      ],
+      "traits": [
+        "masc",
+        "cancelled",
+        "gothchat-out",
+        "province"
+      ],
+      "events": [
+        "forum-exile"
+      ]
+    },
+    {
+      "id": "32",
+      "number": 32,
+      "name": "Anna Saturn",
+      "aliases": [
+        "Анна"
+      ],
+      "traits": [
+        "she",
+        "aroma",
+        "collector"
+      ],
+      "events": [
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "33",
+      "number": 33,
+      "name": "Tea",
+      "aliases": [
+        "Ти"
+      ],
+      "traits": [
+        "she",
+        "aroma",
+        "circle-fan"
+      ],
+      "events": [
+        "aroma-club"
+      ]
+    },
+    {
+      "id": "34",
+      "number": 34,
+      "name": "Петр Егоровский",
+      "aliases": [
+        "Петр"
+      ],
+      "traits": [
+        "masc"
+      ],
+      "events": []
+    },
+    {
+      "id": "35",
+      "number": 35,
+      "name": "Dima",
+      "traits": [
+        "masc"
+      ],
+      "events": []
+    },
+    {
+      "id": "36",
+      "number": 36,
+      "name": "Elizabeth Bathory",
+      "aliases": [
+        "Лиз"
+      ],
+      "traits": [
+        "she"
+      ],
+      "events": []
+    },
+    {
+      "id": "37",
+      "number": 37,
+      "name": "Wilhelmina Novak",
+      "aliases": [
+        "Вильгельмина"
+      ],
+      "traits": [
+        "she",
+        "pill-advice"
+      ],
+      "events": []
+    },
+    {
+      "id": "38",
+      "number": 38,
+      "name": "Григорий Сухарев",
+      "aliases": [
+        "Гриша"
+      ],
+      "traits": [
+        "masc",
+        "gothchat-out"
+      ],
+      "events": [
+        "wednesdays"
+      ]
+    },
+    {
+      "id": "39",
+      "number": 39,
+      "name": "Лилит🕷",
+      "aliases": [
+        "Лилит"
+      ],
+      "traits": [
+        "she"
+      ],
+      "events": []
+    },
+    {
+      "id": "40",
+      "number": 40,
+      "name": "Владислав Андреев Джиза",
+      "aliases": [
+        "Джиза"
+      ],
+      "traits": [
+        "masc"
+      ],
+      "events": []
+    },
+    {
+      "id": "41",
+      "number": 41,
+      "name": "Налари",
+      "traits": [
+        "she"
+      ],
+      "events": [
+        "forest-fest"
+      ]
+    },
+    {
+      "id": "42",
+      "number": 42,
+      "name": "Stanislaw R1",
+      "traits": [
+        "masc"
+      ],
+      "events": []
+    },
+    {
+      "id": "43",
+      "number": 43,
+      "name": "Simon Kirsanov",
+      "aliases": [
+        "Саймон"
+      ],
+      "traits": [
+        "masc"
+      ],
+      "events": []
+    },
+    {
+      "id": "44",
+      "number": 44,
+      "name": "Даня Daniil",
+      "aliases": [
+        "Даня",
+        "Боб"
+      ],
+      "traits": [
+        "masc",
+        "lifts",
+        "walker"
+      ],
+      "events": []
+    },
+    {
+      "id": "45",
+      "number": 45,
+      "name": "Даша Грим",
+      "aliases": [
+        "Даша"
+      ],
+      "traits": [
+        "she",
+        "ch-giver"
+      ],
+      "events": []
+    },
+    {
+      "id": "46",
+      "number": 46,
+      "name": "Alex Nefedov",
+      "traits": [
+        "masc"
+      ],
+      "events": []
+    }
+  ],
+  "traits": [
+    {
+      "id": "she",
+      "label": "она",
+      "text": "Участница чата."
+    },
+    {
+      "id": "masc",
+      "label": "он",
+      "text": "Участник чата."
+    },
+    {
+      "id": "owner",
+      "label": "хозяин чата",
+      "text": "Формальный владелец «Злых Бывших», «Король», вводит запреты пересылки."
+    },
+    {
+      "id": "host",
+      "label": "собрал Злых Бывших",
+      "text": "Создал чат, приглашает и удаляет людей, придумывает ему названия."
+    },
+    {
+      "id": "grudge-ex",
+      "label": "злой экс",
+      "text": "Сам называет себя злой бывшей или бывшим, ради таких и затевался чат."
+    },
+    {
+      "id": "gothchat-out",
+      "label": "за бортом готочата",
+      "text": "Не пускают, выгнали или сам ушёл из основного готочата."
+    },
+    {
+      "id": "ring",
+      "label": "в перчатках",
+      "text": "Спаррингует или зовёт выйти раз на раз в перчатках."
+    },
+    {
+      "id": "lifts",
+      "label": "качок",
+      "text": "Регулярно ходит в качалку, креатин, фото из зала."
+    },
+    {
+      "id": "circles",
+      "label": "кружочник",
+      "text": "Записывает видеокружки в чат, особенно по пьяни."
+    },
+    {
+      "id": "circle-star",
+      "label": "звезда кружков",
+      "text": "Чьи кружки в красных очках весь чат ждёт и пересматривает."
+    },
+    {
+      "id": "circle-fan",
+      "label": "смотрит Мишины кружки",
+      "text": "Признаётся, что заходит в чат ради чужих кружков."
+    },
+    {
+      "id": "binge",
+      "label": "уходит в запой",
+      "text": "Пишет про неделю бухла, опохмел-пати и сутки без сна."
+    },
+    {
+      "id": "party-hard",
+      "label": "до утра на тусе",
+      "text": "Гей-бары до 5:30, караоке, афтерпати."
+    },
+    {
+      "id": "sober-life",
+      "label": "за ЗОЖ",
+      "text": "Не пьёт и не стыдится этого, уговаривает других."
+    },
+    {
+      "id": "meds",
+      "label": "на рецептурке",
+      "text": "Антидепрессанты, атаракс, фенибут, ламотриджин."
+    },
+    {
+      "id": "no-meds",
+      "label": "таблетки — зло",
+      "text": "Считает, что психофарма не нужна: «просто страдайте»."
+    },
+    {
+      "id": "shrink",
+      "label": "мозгоправ",
+      "text": "Психолог по образованию или учится на психолога."
+    },
+    {
+      "id": "pill-advice",
+      "label": "советует таблетки",
+      "text": "Сразу предлагает препарат или рецепт."
+    },
+    {
+      "id": "mourning",
+      "label": "хоронила близких",
+      "text": "Потеряла родных или близких за последнее время."
+    },
+    {
+      "id": "bride",
+      "label": "невеста года",
+      "text": "Роспись на Арбате и венчание в одну осень."
+    },
+    {
+      "id": "stamp-pro",
+      "label": "за ЗАГС",
+      "text": "Брак — показатель серьёзности."
+    },
+    {
+      "id": "stamp-no",
+      "label": "брак — лишнее",
+      "text": "«Зачем брак, если на тебя кладут хер»."
+    },
+    {
+      "id": "church",
+      "label": "венчается",
+      "text": "Ходит в храмы и венчается всерьёз."
+    },
+    {
+      "id": "ex-divorced",
+      "label": "бывший муж",
+      "text": "Был женат и развёлся, иногда дважды."
+    },
+    {
+      "id": "wife8",
+      "label": "жена со стажем",
+      "text": "Давно замужем, носит или носила кольцо."
+    },
+    {
+      "id": "cupid",
+      "label": "сводник",
+      "text": "Сватает кому-нибудь подругу, гадает по натальной карте или подталкивает к свиданию."
+    },
+    {
+      "id": "lonely",
+      "label": "в поиске пары",
+      "text": "Жалуется, что никто не пишет, или ищет «подходящего»."
+    },
+    {
+      "id": "flirt",
+      "label": "флиртует в чате",
+      "text": "Открыто заигрывает прямо в общей ленте."
+    },
+    {
+      "id": "aroma",
+      "label": "ароманьяк",
+      "text": "Отливанты, Фрагрантика, мрачные ароматы."
+    },
+    {
+      "id": "kitten-dealer",
+      "label": "пристраивает котят",
+      "text": "Ищет дом котятам и кошкам."
+    },
+    {
+      "id": "cat-home",
+      "label": "с кошкой дома",
+      "text": "Живёт с кошкой и показывает её в кружках."
+    },
+    {
+      "id": "snakes",
+      "label": "змеевод",
+      "text": "Держит змей и кормит их крысами."
+    },
+    {
+      "id": "bm-ears",
+      "label": "в блэке с юности",
+      "text": "Слушает блэк-метал и шутит на его языке."
+    },
+    {
+      "id": "dsbm",
+      "label": "депрессивный блэк",
+      "text": "Хочет DSBM-каверы и ходит на Nocturnal Depression."
+    },
+    {
+      "id": "six-string",
+      "label": "гитарист",
+      "text": "Играет на гитаре, обсуждает ESP и звукосниматели."
+    },
+    {
+      "id": "tube-amp",
+      "label": "ламповый олдскул",
+      "text": "Ламповый преамп и никакой цифры."
+    },
+    {
+      "id": "digital-amp",
+      "label": "за цифровой процессор",
+      "text": "Мечтает о Fractal и процессорном звуке."
+    },
+    {
+      "id": "stage",
+      "label": "выходит на сцену",
+      "text": "Играет концерты со своей группой."
+    },
+    {
+      "id": "neuro",
+      "label": "нейронщик",
+      "text": "Рисует, переводит и советуется через нейросети."
+    },
+    {
+      "id": "ds-fan",
+      "label": "на DeepSeek",
+      "text": "Плотно работал с DeepSeek и защищает его."
+    },
+    {
+      "id": "ds-hater",
+      "label": "ругает DeepSeek",
+      "text": "Считает, что DeepSeek врёт."
+    },
+    {
+      "id": "hand-code",
+      "label": "код руками",
+      "text": "Ноет на вайбкодинг и сама лезет в data.js."
+    },
+    {
+      "id": "promo",
+      "label": "зовёт на ивенты",
+      "text": "Промокоды, розыгрыши билетов, ссылки на тусы."
+    },
+    {
+      "id": "svd-crew",
+      "label": "SVD22",
+      "text": "Делает или продвигает тусы команды SVD22."
+    },
+    {
+      "id": "air-director",
+      "label": "директор воздуха",
+      "text": "Тот, над кем стебутся, что он «надменно поменял ценности»."
+    },
+    {
+      "id": "feeder",
+      "label": "кормит всех",
+      "text": "Варит борщи и грибные супы часами."
+    },
+    {
+      "id": "glutton",
+      "label": "чревоугодник",
+      "text": "Щи с гречкой на завтрак, айран, кленовый сироп."
+    },
+    {
+      "id": "borsch",
+      "label": "за борщ",
+      "text": "Голосовал в борщевом опросе всерьёз."
+    },
+    {
+      "id": "dark-joke",
+      "label": "чёрный юмор",
+      "text": "Смеётся над смертью, дуркой и похоронами."
+    },
+    {
+      "id": "edge",
+      "label": "шутки про майора",
+      "text": "Зиги, NSBM и «товарищ майор отдела Э» в шутку."
+    },
+    {
+      "id": "kozhin",
+      "label": "шутит про Кожина",
+      "text": "Поддерживает вечный мем про шутки Кожина."
+    },
+    {
+      "id": "igor-side",
+      "label": "понимает Игоря",
+      "text": "Считает, что Игорь вправе решать, кого пускать."
+    },
+    {
+      "id": "igor-against",
+      "label": "против самодурства Игоря",
+      "text": "Осуждает «тоталитарное нытьё» и баны по обиде."
+    },
+    {
+      "id": "leo-roast",
+      "label": "травит Лео",
+      "text": "Участвовала или участвовал в ноябрьской прожарке Лео."
+    },
+    {
+      "id": "calm-words",
+      "label": "решает словами",
+      "text": "«99% недопонимания решается словами»."
+    },
+    {
+      "id": "no-fights",
+      "label": "против мордобоя",
+      "text": "«Не надо файт», неконфликтная."
+    },
+    {
+      "id": "fight-ok",
+      "label": "помахаться — норм",
+      "text": "Не прочь решить вопрос кулаками."
+    },
+    {
+      "id": "cancelled",
+      "label": "отменённый",
+      "text": "Был обвинён или отменён в тусовке."
+    },
+    {
+      "id": "proof",
+      "label": "суд, а не самосуд",
+      "text": "Требует доказательств, советует идти к юристу."
+    },
+    {
+      "id": "dasha-ch",
+      "label": "в ЧС у Даши",
+      "text": "Оказался в блоке у Даши Грим."
+    },
+    {
+      "id": "ch-giver",
+      "label": "ставит в ЧС",
+      "text": "Блокирует людей, не объясняя причин."
+    },
+    {
+      "id": "kart-ch",
+      "label": "в ЧС у Картошки",
+      "text": "Звонил ей по пьяни и улетел в блок."
+    },
+    {
+      "id": "province",
+      "label": "не из Москвы",
+      "text": "Смоленск, Питер, Беларусь, Урал."
+    },
+    {
+      "id": "tutor",
+      "label": "преподаёт",
+      "text": "Ведёт уроки или учеников."
+    },
+    {
+      "id": "hosp",
+      "label": "в общепите",
+      "text": "Бар или ресторан, смены по 13 часов."
+    },
+    {
+      "id": "grind",
+      "label": "пашет без выходных",
+      "text": "6/1, 5/2 по 13 часов, «отдать жизнь работе»."
+    },
+    {
+      "id": "collector",
+      "label": "собирает всякое",
+      "text": "Монеты, крышки Hoegaarden, старые книги, отливанты."
+    },
+    {
+      "id": "rpg-table",
+      "label": "за столом НРИ",
+      "text": "Водит кампейн или играет в нём колдуном."
+    },
+    {
+      "id": "dota",
+      "label": "дотер",
+      "text": "Предлагает решать конфликты в Доте."
+    },
+    {
+      "id": "warham",
+      "label": "вархаммерщик",
+      "text": "Вархаммер, Император и норвежские пессимисты."
+    },
+    {
+      "id": "inked",
+      "label": "в татухах",
+      "text": "Забит татуировками, обсуждает салоны."
+    },
+    {
+      "id": "tattooist",
+      "label": "бьёт тату",
+      "text": "Предлагает набить тату бесплатно."
+    },
+    {
+      "id": "sd-old",
+      "label": "помнит старую точку",
+      "text": "Тусил на легендарной старой точке, где «были все»."
+    },
+    {
+      "id": "walker",
+      "label": "ходит пешком",
+      "text": "Походы через Битцу, лесные среды, велосипед."
+    },
+    {
+      "id": "ex-friendly",
+      "label": "дружит с бывшими",
+      "text": "Тепло отзывается о бывших и общается с ними."
+    },
+    {
+      "id": "young",
+      "label": "младшее поколение",
+      "text": "Младше почти всех в чате."
+    },
+    {
+      "id": "elder",
+      "label": "в тусе с нулевых",
+      "text": "Старший, «самый взрослый, мудрость»."
+    },
+    {
+      "id": "guard-war",
+      "label": "война с охраной",
+      "text": "Охрана клубов выгоняет его до утра."
+    }
+  ],
+  "traitRules": [
+    {
+      "from": "owner",
+      "to": "host",
+      "score": 1,
+      "reason": "Король благоволит тому, кто собрал чат"
+    },
+    {
+      "from": "host",
+      "to": "owner",
+      "score": 1,
+      "reason": "почтение Королю"
+    },
+    {
+      "from": "host",
+      "to": "grudge-ex",
+      "score": 1,
+      "reason": "приютил выдворенных"
+    },
+    {
+      "from": "grudge-ex",
+      "to": "host",
+      "score": 1,
+      "reason": "дал убежище злым экс"
+    },
+    {
+      "from": "gothchat-out",
+      "to": "gothchat-out",
+      "score": 1,
+      "reason": "вместе за бортом готочата"
+    },
+    {
+      "from": "gothchat-out",
+      "to": "igor-side",
+      "score": -1,
+      "reason": "оправдывает того, кто не пускает"
+    },
+    {
+      "from": "igor-against",
+      "to": "igor-side",
+      "score": -1,
+      "reason": "выгораживает самодура"
+    },
+    {
+      "from": "igor-side",
+      "to": "igor-against",
+      "score": -1,
+      "reason": "раздувают обиду на Игоря"
+    },
+    {
+      "from": "ring",
+      "to": "ring",
+      "score": 1,
+      "reason": "спарринговать вместе"
+    },
+    {
+      "from": "lifts",
+      "to": "lifts",
+      "score": 1,
+      "reason": "одна железная среда"
+    },
+    {
+      "from": "circles",
+      "to": "circles",
+      "score": 1,
+      "reason": "перекидываются кружками"
+    },
+    {
+      "to": "circle-star",
+      "score": 1,
+      "reason": "весь чат живёт ради его кружков",
+      "fromAll": true
+    },
+    {
+      "from": "circle-fan",
+      "to": "circles",
+      "score": 1,
+      "reason": "досматривает кружки до конца"
+    },
+    {
+      "from": "binge",
+      "to": "binge",
+      "score": 1,
+      "reason": "пьют одним марафоном"
+    },
+    {
+      "from": "sober-life",
+      "to": "binge",
+      "score": -1,
+      "reason": "езжайте домой трезветь"
+    },
+    {
+      "from": "binge",
+      "to": "sober-life",
+      "score": -1,
+      "reason": "трезвый зануда"
+    },
+    {
+      "from": "party-hard",
+      "to": "party-hard",
+      "score": 1,
+      "reason": "до закрытия бара"
+    },
+    {
+      "from": "meds",
+      "to": "meds",
+      "score": 1,
+      "reason": "сверяют дозировки"
+    },
+    {
+      "from": "no-meds",
+      "to": "meds",
+      "score": -1,
+      "reason": "колёса — херня"
+    },
+    {
+      "from": "meds",
+      "to": "shrink",
+      "score": 1,
+      "reason": "выслушает без осуждения"
+    },
+    {
+      "from": "shrink",
+      "score": 1,
+      "reason": "готов выслушать любого",
+      "toAll": true
+    },
+    {
+      "from": "shrink",
+      "to": "pill-advice",
+      "score": -1,
+      "reason": "сначала разговор, потом рецепт"
+    },
+    {
+      "from": "pill-advice",
+      "to": "shrink",
+      "score": -1,
+      "reason": "без фармы не вылечишь"
+    },
+    {
+      "from": "mourning",
+      "to": "mourning",
+      "score": 1,
+      "reason": "понимает, что такое похороны подряд"
+    },
+    {
+      "from": "she",
+      "to": "mourning",
+      "score": 1,
+      "reason": "обнимет по-женски",
+      "alsoHas": "she"
+    },
+    {
+      "from": "stamp-pro",
+      "to": "bride",
+      "score": 1,
+      "reason": "правильно, что в ЗАГС"
+    },
+    {
+      "from": "stamp-no",
+      "to": "stamp-pro",
+      "score": -1,
+      "reason": "штамп ничего не решает"
+    },
+    {
+      "from": "stamp-no",
+      "to": "church",
+      "score": -1,
+      "reason": "венчание без веры — клоунада"
+    },
+    {
+      "from": "ex-divorced",
+      "to": "ex-divorced",
+      "score": 1,
+      "reason": "разведёнцы поймут"
+    },
+    {
+      "from": "cupid",
+      "to": "lonely",
+      "score": 1,
+      "reason": "надо срочно пристроить"
+    },
+    {
+      "from": "flirt",
+      "to": "she",
+      "score": 1,
+      "reason": "подкатывает в общей ленте",
+      "fromAlso": "masc",
+      "alsoLacks": "wife8"
+    },
+    {
+      "from": "flirt",
+      "to": "flirt",
+      "score": 1,
+      "reason": "искрит"
+    },
+    {
+      "from": "aroma",
+      "to": "aroma",
+      "score": 1,
+      "reason": "обмен отливантами"
+    },
+    {
+      "from": "kitten-dealer",
+      "score": 1,
+      "reason": "есть куда пристроить котёнка",
+      "toWord": "кошк"
+    },
+    {
+      "from": "cat-home",
+      "to": "cat-home",
+      "score": 1,
+      "reason": "котомамы"
+    },
+    {
+      "from": "snakes",
+      "to": "snakes",
+      "score": 1,
+      "reason": "сравнивают, чья змея откормленнее"
+    },
+    {
+      "from": "bm-ears",
+      "to": "bm-ears",
+      "score": 1,
+      "reason": "один блэк в наушниках"
+    },
+    {
+      "from": "six-string",
+      "to": "six-string",
+      "score": 1,
+      "reason": "меряются гитарами"
+    },
+    {
+      "from": "tube-amp",
+      "to": "digital-amp",
+      "score": -1,
+      "reason": "процессор — пластмасса"
+    },
+    {
+      "from": "digital-amp",
+      "to": "tube-amp",
+      "score": -1,
+      "reason": "лампы — каменный век"
+    },
+    {
+      "from": "stage",
+      "to": "stage",
+      "score": 1,
+      "reason": "коллеги по сцене"
+    },
+    {
+      "from": "neuro",
+      "to": "neuro",
+      "score": 1,
+      "reason": "делятся промптами"
+    },
+    {
+      "from": "hand-code",
+      "to": "neuro",
+      "score": -1,
+      "reason": "ноет на вайбкодинг"
+    },
+    {
+      "from": "ds-hater",
+      "to": "ds-fan",
+      "score": -1,
+      "reason": "DeepSeek врёт"
+    },
+    {
+      "from": "svd-crew",
+      "to": "svd-crew",
+      "score": 1,
+      "reason": "одна команда SVD22"
+    },
+    {
+      "from": "leo-roast",
+      "to": "air-director",
+      "score": -1,
+      "reason": "тяфкает на всех и не здоровается"
+    },
+    {
+      "from": "leo-roast",
+      "to": "leo-roast",
+      "score": 1,
+      "reason": "дружно прожаривают"
+    },
+    {
+      "from": "feeder",
+      "to": "glutton",
+      "score": 1,
+      "reason": "есть кого кормить"
+    },
+    {
+      "from": "borsch",
+      "to": "borsch",
+      "score": 1,
+      "reason": "единый борщевой фронт"
+    },
+    {
+      "from": "dark-joke",
+      "to": "dark-joke",
+      "score": 1,
+      "reason": "смеются над смертью"
+    },
+    {
+      "from": "edge",
+      "to": "edge",
+      "score": 1,
+      "reason": "майорские шутки на двоих"
+    },
+    {
+      "from": "she",
+      "to": "edge",
+      "score": -1,
+      "reason": "зиги в шутку не смешные",
+      "fromAlsoLacks": "dark-joke"
+    },
+    {
+      "from": "kozhin",
+      "to": "kozhin",
+      "score": 1,
+      "reason": "общий мем про Кожина"
+    },
+    {
+      "from": "calm-words",
+      "to": "calm-words",
+      "score": 1,
+      "reason": "договорятся словами"
+    },
+    {
+      "from": "fight-ok",
+      "to": "fight-ok",
+      "score": 1,
+      "reason": "выйти раз на раз"
+    },
+    {
+      "from": "fight-ok",
+      "to": "fight-ok",
+      "score": -1,
+      "reason": "зачем махаться",
+      "fromLacks": true,
+      "fromAlso": "no-fights"
+    },
+    {
+      "from": "cancelled",
+      "to": "cancelled",
+      "score": 1,
+      "reason": "отменённые держатся вместе"
+    },
+    {
+      "from": "proof",
+      "to": "cancelled",
+      "score": 1,
+      "reason": "без пруфов не виноват"
+    },
+    {
+      "from": "cancelled",
+      "to": "proof",
+      "score": 1,
+      "reason": "за честный суд"
+    },
+    {
+      "from": "dasha-ch",
+      "to": "dasha-ch",
+      "score": 1,
+      "reason": "клуб отвергнутых Дашей"
+    },
+    {
+      "from": "dasha-ch",
+      "to": "ch-giver",
+      "score": -1,
+      "reason": "блок без причины"
+    },
+    {
+      "from": "ch-giver",
+      "to": "dasha-ch",
+      "score": -1,
+      "reason": "занесла в блок"
+    },
+    {
+      "from": "kart-ch",
+      "to": "kart-ch",
+      "score": 1,
+      "reason": "вместе звонили Картошке по пьяни"
+    },
+    {
+      "from": "province",
+      "to": "province",
+      "score": 1,
+      "reason": "приезжие"
+    },
+    {
+      "from": "grind",
+      "to": "grind",
+      "score": 1,
+      "reason": "живут на работе"
+    },
+    {
+      "from": "collector",
+      "to": "collector",
+      "score": 1,
+      "reason": "показывают коллекции"
+    },
+    {
+      "from": "rpg-table",
+      "to": "rpg-table",
+      "score": 1,
+      "reason": "одна партия"
+    },
+    {
+      "from": "warham",
+      "to": "warham",
+      "score": 1,
+      "reason": "за Императора"
+    },
+    {
+      "from": "inked",
+      "to": "tattooist",
+      "score": 1,
+      "reason": "набьёт бесплатно"
+    },
+    {
+      "from": "sd-old",
+      "to": "sd-old",
+      "score": 1,
+      "reason": "помнят, как там были все"
+    },
+    {
+      "from": "walker",
+      "to": "walker",
+      "score": 1,
+      "reason": "пешком через Битцу"
+    },
+    {
+      "from": "",
+      "to": "walker",
+      "score": 1,
+      "reason": "проведёт к лосям"
+    },
+    {
+      "from": "ex-friendly",
+      "to": "ex-friendly",
+      "score": 1,
+      "reason": "с бывшими на связи"
+    },
+    {
+      "from": "guard-war",
+      "to": "guard-war",
+      "score": 1,
+      "reason": "клятва против охраны"
+    }
+  ],
+  "events": [
+    {
+      "id": "forest-fest",
+      "label": "Лесной готофест прошлым летом",
+      "text": "Палатки, шишки в палатку Игоря, «губастенькая» и психолог, который «принюхался»."
+    },
+    {
+      "id": "wednesdays",
+      "label": "Лесные среды в Лосинке",
+      "text": "Ли и Вася: качалка на Рокоссовского, мангал в лесу, путь в темноте без фонарика."
+    },
+    {
+      "id": "svoboda",
+      "label": "GUP 6 в «Свободе»",
+      "text": "26.09: Кис на сцене, впис в Химках, менты в такси на Рязанке."
+    },
+    {
+      "id": "smoke-mosh",
+      "label": "Мош в курилке «Свободы»",
+      "text": "FFA в курилке: Тех, Андрей, Воеслав, Лахримэ и охранник."
+    },
+    {
+      "id": "arbat",
+      "label": "Роспись на Арбате и венчание",
+      "text": "11.11 Вал и Даниил: фата 210 см, аэрогриль от Алисы."
+    },
+    {
+      "id": "relapse",
+      "label": "Ноябрьский срыв Вал",
+      "text": "Передоз и лезвие; чат ночью уговаривал держаться и писать психиатру."
+    },
+    {
+      "id": "govnari",
+      "label": "Ночь «говнарей»",
+      "text": "10.10: пьяные кружки, «езжайте домой» и «иди водки наверни»."
+    },
+    {
+      "id": "misha-out",
+      "label": "Миша хлопнул дверью",
+      "text": "18.10: после бутылки и отмены золофта вышел из всех чатов и вернулся."
+    },
+    {
+      "id": "leo-kick",
+      "label": "Алиса и Лео разошлись",
+      "text": "05.11: Алиса вышла сама, Тех вернул её и удалил Лео."
+    },
+    {
+      "id": "tree-site",
+      "label": "Сайт Chat_tree",
+      "text": "21.11 Ли выложил карту дружбы и вражды, все нашли себя и обиделись."
+    },
+    {
+      "id": "nov-landing",
+      "label": "Десант 27.11",
+      "text": "Слава и Кей зашли по ссылке из готочата, чат за вечер написал 600 сообщений."
+    },
+    {
+      "id": "forum-exile",
+      "label": "Изгнанник с готофорума",
+      "text": "30.11 Павел пришёл после обвинений без пруфов и ищет юриста."
+    },
+    {
+      "id": "smena",
+      "label": "Готская ночь в «Смене»",
+      "text": "21.11: Ешка и Тех подлетели к Лео, а тот не поздоровался."
+    },
+    {
+      "id": "borsch-poll",
+      "label": "Борщевой опрос",
+      "text": "10–11.11: варианты дописывали все, кто хотел."
+    },
+    {
+      "id": "sd-song",
+      "label": "Песня про старую точку",
+      "text": "23.11 Ешка переделала «Ах как хочется вернуться», чат дописывал куплеты."
+    },
+    {
+      "id": "aroma-club",
+      "label": "Клуб ароманьяков",
+      "text": "23–26.11: отливанты, «огурцы дядя Ваня» и пробники Шанель."
+    },
+    {
+      "id": "kittens",
+      "label": "Котята ищут дом",
+      "text": "Римма, «Бесоебская кошка», Кожка и Мя."
+    },
+    {
+      "id": "eyes-test",
+      "label": "Тест по глазам",
+      "text": "04.10 RMET: кто как читает эмоции по взгляду."
+    }
+  ],
+  "eventRules": [
+    {
+      "from": "aroma-club",
+      "to": "aroma-club",
+      "score": 1,
+      "reason": "нюхали одни пробники"
+    },
+    {
+      "from": "smoke-mosh",
+      "to": "smoke-mosh",
+      "score": 1,
+      "reason": "плечом к плечу в курилке"
+    }
+  ],
+  "pairs": [
+    {
+      "from": "3",
+      "to": "8",
+      "score": 2,
+      "reason": "«Люблю тебя, Здоровяк», зовёт на спарринги"
+    },
+    {
+      "from": "8",
+      "to": "3",
+      "score": 1,
+      "reason": "ходит к нему в чат, хоть и зовёт «Ли на подмене шуток Кожина»"
+    },
+    {
+      "from": "3",
+      "to": "5",
+      "score": 2,
+      "reason": "Сергиев Посад, абсент и крыша — дружба с юности"
+    },
+    {
+      "from": "5",
+      "to": "3",
+      "score": 2,
+      "reason": "«хорошее было время», «ты меня еблом по асфальту протащил»"
+    },
+    {
+      "from": "3",
+      "to": "10",
+      "score": 1,
+      "reason": "вернул в чат и учит кливбэнгерам"
+    },
+    {
+      "from": "3",
+      "to": "4",
+      "score": 2,
+      "reason": "«Здоровым быть не позор» — вступился ночью",
+      "event": "govnari"
+    },
+    {
+      "from": "4",
+      "to": "3",
+      "score": 2,
+      "reason": "«у меня авка Теха на смайлике»"
+    },
+    {
+      "from": "3",
+      "to": "2",
+      "score": 1,
+      "reason": "вместе подлетели к Лео в «Смене»",
+      "event": "smena"
+    },
+    {
+      "from": "2",
+      "to": "3",
+      "score": 1,
+      "reason": "боится потерять очки дружбы с Техом"
+    },
+    {
+      "from": "3",
+      "to": "6",
+      "score": 2,
+      "reason": "вернул в чат и ради неё удалил Лео",
+      "event": "leo-kick"
+    },
+    {
+      "from": "6",
+      "to": "3",
+      "score": 1,
+      "reason": "«Саш, че я Игорю плохого сделала» — делится с ним"
+    },
+    {
+      "from": "3",
+      "to": "1",
+      "score": 1,
+      "reason": "«ты победила, самая крутая» после теста"
+    },
+    {
+      "from": "1",
+      "to": "3",
+      "score": 1,
+      "reason": "«тех умнее меня»"
+    },
+    {
+      "from": "3",
+      "to": "17",
+      "score": -1,
+      "reason": "удалил из чата, чтобы осталась Алиса",
+      "event": "leo-kick"
+    },
+    {
+      "from": "17",
+      "to": "3",
+      "score": -1,
+      "reason": "«Сань, он здоровый лоб» — упрёк за Диму",
+      "event": "govnari"
+    },
+    {
+      "from": "3",
+      "to": "12",
+      "score": 1,
+      "reason": "«горжусь тобой, Андрюха» после стычки с охраной"
+    },
+    {
+      "from": "12",
+      "to": "3",
+      "score": 1,
+      "reason": "вместе в моше курилки",
+      "event": "smoke-mosh"
+    },
+    {
+      "from": "3",
+      "to": "31",
+      "score": 1,
+      "reason": "«Готочат для тех, кого выгнали из Готочата»",
+      "event": "forum-exile"
+    },
+    {
+      "from": "31",
+      "to": "3",
+      "score": 1,
+      "reason": "принял его после изгнания",
+      "event": "forum-exile"
+    },
+    {
+      "from": "3",
+      "to": "20",
+      "score": 1,
+      "reason": "среды в лесу и качалка на Рокоссовского",
+      "event": "wednesdays"
+    },
+    {
+      "from": "20",
+      "to": "3",
+      "score": 2,
+      "reason": "«мы с Техом планируем в среду»"
+    },
+    {
+      "from": "3",
+      "to": "44",
+      "score": 1,
+      "reason": "«поприветствуем Боба!» — гид к лосям"
+    },
+    {
+      "from": "30",
+      "to": "3",
+      "score": 1,
+      "reason": "звала помахаться на готик-пати"
+    },
+    {
+      "from": "3",
+      "to": "18",
+      "score": 1,
+      "reason": "сам выдал ему тег психолога"
+    },
+    {
+      "from": "3",
+      "to": "14",
+      "score": 1,
+      "reason": "«ты отважный, без шуток»",
+      "event": "nov-landing"
+    },
+    {
+      "from": "14",
+      "to": "3",
+      "score": 1,
+      "reason": "вместе вспоминали Лондон 80-х"
+    },
+    {
+      "from": "3",
+      "to": "11",
+      "score": 1,
+      "reason": "«ты видимо Скай» — сразу записал в злые экс Ешки",
+      "event": "nov-landing"
+    },
+    {
+      "from": "38",
+      "to": "3",
+      "score": 1,
+      "reason": "«скучаю по вам»"
+    },
+    {
+      "from": "5",
+      "to": "8",
+      "score": 2,
+      "reason": "«захожу сюда онли ради Мишиных кружков»"
+    },
+    {
+      "from": "8",
+      "to": "5",
+      "score": 1,
+      "reason": "гуляли до метро, когда упал Яндекс"
+    },
+    {
+      "from": "5",
+      "to": "16",
+      "score": 2,
+      "reason": "«люблю Ваню»"
+    },
+    {
+      "from": "16",
+      "to": "5",
+      "score": 2,
+      "reason": "хочет купить квартиру в его доме в Химках"
+    },
+    {
+      "from": "5",
+      "to": "2",
+      "score": 1,
+      "reason": "«держу кулачки» за её роман"
+    },
+    {
+      "from": "2",
+      "to": "5",
+      "score": 1,
+      "reason": "«Артём всегда говорит правду, проницателен»"
+    },
+    {
+      "from": "5",
+      "to": "30",
+      "score": 2,
+      "reason": "«Единственная» — сам привёл её в чат"
+    },
+    {
+      "from": "5",
+      "to": "19",
+      "score": 1,
+      "reason": "«я тебя боюсь, видишь насквозь» — уважение",
+      "event": "eyes-test"
+    },
+    {
+      "from": "5",
+      "to": "18",
+      "score": 1,
+      "reason": "«авторитетен только психолог Станислав»"
+    },
+    {
+      "from": "5",
+      "to": "10",
+      "score": -1,
+      "reason": "«из-за тебя не выебал телку из Бэдкрауна»"
+    },
+    {
+      "from": "10",
+      "to": "5",
+      "score": 1,
+      "reason": "«поебёмся?» — одна морилка на двоих"
+    },
+    {
+      "from": "9",
+      "to": "5",
+      "score": -1,
+      "reason": "названивал по пьяни, а теперь не узнаёт"
+    },
+    {
+      "from": "5",
+      "to": "23",
+      "score": 1,
+      "reason": "«Люблю Гошу» — больше, чем Ольгу"
+    },
+    {
+      "from": "4",
+      "to": "5",
+      "score": 1,
+      "reason": "ездил к нему в Химки после ГУПа",
+      "event": "svoboda"
+    },
+    {
+      "from": "5",
+      "to": "6",
+      "score": 1,
+      "reason": "«рассказывай» — выслушал её грусть в личке"
+    },
+    {
+      "from": "6",
+      "to": "5",
+      "score": 1,
+      "reason": "зовёт «Тем» в караоке"
+    },
+    {
+      "from": "5",
+      "to": "17",
+      "score": -2,
+      "reason": "«лицемерие заебало, СВД привет»"
+    },
+    {
+      "from": "17",
+      "to": "5",
+      "score": -2,
+      "reason": "давняя неприязнь из-за Эльвиры"
+    },
+    {
+      "from": "5",
+      "to": "12",
+      "score": 2,
+      "reason": "«Люблю Андрея», «Король, введи войска»"
+    },
+    {
+      "from": "12",
+      "to": "5",
+      "score": 1,
+      "reason": "«ты блэк-метал король»"
+    },
+    {
+      "from": "5",
+      "to": "1",
+      "score": -1,
+      "reason": "«выглядишь жестокой» — заступился за Влада"
+    },
+    {
+      "from": "5",
+      "to": "11",
+      "score": 1,
+      "reason": "«пригласи её на свидание» — сводит с Ешкой"
+    },
+    {
+      "from": "4",
+      "to": "16",
+      "score": 2,
+      "reason": "лучший поход Бутово→Битца под хэви-метал"
+    },
+    {
+      "from": "16",
+      "to": "4",
+      "score": 2,
+      "reason": "«вчера круто было» — гуляли вместе"
+    },
+    {
+      "from": "4",
+      "to": "12",
+      "score": 1,
+      "reason": "час про ламповый преамп"
+    },
+    {
+      "from": "12",
+      "to": "4",
+      "score": 1,
+      "reason": "всерьёз спорил про гитарный звук"
+    },
+    {
+      "from": "4",
+      "to": "17",
+      "score": -2,
+      "reason": "«дрыщ, тяфкал на меня, думал ему ничего не будет»",
+      "event": "govnari"
+    },
+    {
+      "from": "17",
+      "to": "4",
+      "score": -2,
+      "reason": "«попустись, иди водки наверни»",
+      "event": "govnari"
+    },
+    {
+      "from": "4",
+      "to": "6",
+      "score": -1,
+      "reason": "«у тебя проблемы с самооценкой»",
+      "event": "govnari"
+    },
+    {
+      "from": "6",
+      "to": "4",
+      "score": -2,
+      "reason": "«съеби в гуляши, малой, инфу Игорю передаёшь»",
+      "event": "govnari"
+    },
+    {
+      "from": "4",
+      "to": "1",
+      "score": 1,
+      "reason": "зовёт на «Хэлл» с проходками"
+    },
+    {
+      "from": "4",
+      "to": "2",
+      "score": 1,
+      "reason": "«даже Ешку люблю, хоть она и бесячая»"
+    },
+    {
+      "from": "2",
+      "to": "4",
+      "score": 1,
+      "reason": "подхватил её песню",
+      "event": "sd-song"
+    },
+    {
+      "from": "4",
+      "to": "8",
+      "score": 2,
+      "reason": "«фан-чат Миши»"
+    },
+    {
+      "from": "4",
+      "to": "31",
+      "score": 1,
+      "reason": "«приколдесный тип, наклеветали»",
+      "event": "forum-exile"
+    },
+    {
+      "from": "4",
+      "to": "30",
+      "score": 1,
+      "reason": "расспрашивал про хугакоины"
+    },
+    {
+      "from": "4",
+      "to": "7",
+      "score": -1,
+      "reason": "«ты Кожин?» — про её шутки"
+    },
+    {
+      "from": "4",
+      "to": "14",
+      "score": 1,
+      "reason": "«самый взрослый, мудрость»",
+      "event": "nov-landing"
+    },
+    {
+      "from": "4",
+      "to": "27",
+      "score": 1,
+      "reason": "«пиши: хорошая и ласковая»",
+      "event": "kittens"
+    },
+    {
+      "from": "6",
+      "to": "17",
+      "score": 1,
+      "reason": "«Лео люблю» — до ноября"
+    },
+    {
+      "from": "17",
+      "to": "6",
+      "score": 2,
+      "reason": "«встречаюсь с девушкой, её Алиса зовут, красивая»"
+    },
+    {
+      "from": "6",
+      "to": "1",
+      "score": 2,
+      "reason": "подарила аэрогриль и стояла рядом в храме",
+      "event": "arbat"
+    },
+    {
+      "from": "1",
+      "to": "6",
+      "score": 2,
+      "reason": "«я её уже забрала», звала на роспись",
+      "event": "arbat"
+    },
+    {
+      "from": "6",
+      "to": "8",
+      "score": 2,
+      "reason": "«живу ради кружочков Миши»"
+    },
+    {
+      "from": "8",
+      "to": "6",
+      "score": 1,
+      "reason": "советует ей ролики про психологию"
+    },
+    {
+      "from": "6",
+      "to": "2",
+      "score": 2,
+      "reason": "«я у неё уже жила»"
+    },
+    {
+      "from": "2",
+      "to": "6",
+      "score": 1,
+      "reason": "«ради тебя, Алис» — перестала травить Лео"
+    },
+    {
+      "from": "6",
+      "to": "11",
+      "score": 1,
+      "reason": "«Слава оживил чат»"
+    },
+    {
+      "from": "11",
+      "to": "6",
+      "score": 1,
+      "reason": "«не ревнуй»"
+    },
+    {
+      "from": "6",
+      "to": "12",
+      "score": 1,
+      "reason": "попросила запрет пересылки — он ввёл"
+    },
+    {
+      "from": "12",
+      "to": "6",
+      "score": 1,
+      "reason": "«бесит ситуация с Игоряшей» — на её стороне"
+    },
+    {
+      "from": "6",
+      "to": "45",
+      "score": 1,
+      "reason": "дважды извинялась перед ней"
+    },
+    {
+      "from": "6",
+      "to": "28",
+      "score": -1,
+      "reason": "минус вайб после караоке"
+    },
+    {
+      "from": "28",
+      "to": "6",
+      "score": -1,
+      "reason": "тот же караочный осадок"
+    },
+    {
+      "from": "6",
+      "to": "29",
+      "score": 1,
+      "reason": "сватает её Мише"
+    },
+    {
+      "from": "1",
+      "to": "18",
+      "score": 2,
+      "reason": "вытащил из ноябрьского срыва",
+      "event": "relapse"
+    },
+    {
+      "from": "18",
+      "to": "1",
+      "score": 1,
+      "reason": "«спокойствие, не закидываться»",
+      "event": "relapse"
+    },
+    {
+      "from": "9",
+      "to": "1",
+      "score": 1,
+      "reason": "хочет потрогать её змею"
+    },
+    {
+      "from": "1",
+      "to": "9",
+      "score": 1,
+      "reason": "«под надзором врачей» — услышала",
+      "event": "relapse"
+    },
+    {
+      "from": "19",
+      "to": "1",
+      "score": 1,
+      "reason": "делилась страхом взрослой дурки",
+      "event": "relapse"
+    },
+    {
+      "from": "1",
+      "to": "27",
+      "score": 1,
+      "reason": "хочет забрать Кожку после переезда",
+      "event": "kittens"
+    },
+    {
+      "from": "27",
+      "to": "1",
+      "score": 1,
+      "reason": "нашла Кожке хозяйку",
+      "event": "kittens"
+    },
+    {
+      "from": "1",
+      "to": "17",
+      "score": -2,
+      "reason": "«33 сироте ебаной», «когда-нибудь толпой отхуярят»"
+    },
+    {
+      "from": "1",
+      "to": "11",
+      "score": 1,
+      "reason": "готова бесплатно набить ему тату"
+    },
+    {
+      "from": "11",
+      "to": "1",
+      "score": 1,
+      "reason": "обсуждает с ней место и размер тату"
+    },
+    {
+      "from": "1",
+      "to": "8",
+      "score": 1,
+      "reason": "«охуенный друг ты»"
+    },
+    {
+      "from": "20",
+      "to": "1",
+      "score": 1,
+      "reason": "«хороший мальчик» — зовёт её мужа в качалку"
+    },
+    {
+      "from": "1",
+      "to": "2",
+      "score": 1,
+      "reason": "«машку за ляжку»"
+    },
+    {
+      "from": "2",
+      "to": "11",
+      "score": 2,
+      "reason": "флирт весь вечер и «две випки на Nocturnal Depression»"
+    },
+    {
+      "from": "11",
+      "to": "2",
+      "score": 2,
+      "reason": "«с понедельника живу у Ешки»"
+    },
+    {
+      "from": "2",
+      "to": "17",
+      "score": -2,
+      "reason": "«в «Смене» даже не поздоровался»",
+      "event": "smena"
+    },
+    {
+      "from": "2",
+      "to": "12",
+      "score": -1,
+      "reason": "огрызнулась на разнос за опрос"
+    },
+    {
+      "from": "12",
+      "to": "2",
+      "score": -1,
+      "reason": "«смысл кидать опрос туда, где никто не пойдёт»"
+    },
+    {
+      "from": "2",
+      "to": "23",
+      "score": 1,
+      "reason": "«не пиши бывшей» — любимая подколка"
+    },
+    {
+      "from": "23",
+      "to": "2",
+      "score": 1,
+      "reason": "вместе рисуют в GPT"
+    },
+    {
+      "from": "32",
+      "to": "2",
+      "score": 1,
+      "reason": "«на Коломенской дам затестить»",
+      "event": "aroma-club"
+    },
+    {
+      "from": "2",
+      "to": "33",
+      "score": 1,
+      "reason": "поддержала идею скидываться на пробники",
+      "event": "aroma-club"
+    },
+    {
+      "from": "33",
+      "to": "2",
+      "score": 1,
+      "reason": "нашла соратницу по клубу",
+      "event": "aroma-club"
+    },
+    {
+      "from": "2",
+      "to": "7",
+      "score": 1,
+      "reason": "рада роли злодейки в шубе"
+    },
+    {
+      "from": "7",
+      "to": "2",
+      "score": 1,
+      "reason": "обещает шубу с Таобао"
+    },
+    {
+      "from": "2",
+      "to": "9",
+      "score": -1,
+      "reason": "спор про каблуков"
+    },
+    {
+      "from": "9",
+      "to": "2",
+      "score": -1,
+      "reason": "«подстилка общественного мнения»"
+    },
+    {
+      "from": "2",
+      "to": "44",
+      "score": 1,
+      "reason": "дорожит дружбой с Бобом"
+    },
+    {
+      "from": "8",
+      "to": "12",
+      "score": 1,
+      "reason": "«Андрей Киселев — готический король»"
+    },
+    {
+      "from": "12",
+      "to": "8",
+      "score": 1,
+      "reason": "зовёт в Воронеж на концерт"
+    },
+    {
+      "from": "8",
+      "to": "7",
+      "score": 1,
+      "reason": "«совпадает юмор»"
+    },
+    {
+      "from": "7",
+      "to": "8",
+      "score": 1,
+      "reason": "«буду гонять тебя с пивом»",
+      "event": "misha-out"
+    },
+    {
+      "from": "8",
+      "to": "17",
+      "score": 1,
+      "reason": "звал на бокс",
+      "event": "misha-out"
+    },
+    {
+      "from": "17",
+      "to": "8",
+      "score": 1,
+      "reason": "«хуярь как в последний раз» — косплеит его",
+      "event": "misha-out"
+    },
+    {
+      "from": "8",
+      "to": "10",
+      "score": 1,
+      "reason": "ждёт его на Зеленодольской"
+    },
+    {
+      "from": "10",
+      "to": "8",
+      "score": 2,
+      "reason": "#мишаживи"
+    },
+    {
+      "from": "13",
+      "to": "8",
+      "score": 1,
+      "reason": "«везде давят» — поддержал из-за работы"
+    },
+    {
+      "from": "26",
+      "to": "8",
+      "score": 1,
+      "reason": "сочувствует из-за больничного"
+    },
+    {
+      "from": "33",
+      "to": "8",
+      "score": 2,
+      "reason": "«хочу быть им»"
+    },
+    {
+      "from": "8",
+      "to": "29",
+      "score": 1,
+      "reason": "курили вместе на фесте",
+      "event": "forest-fest"
+    },
+    {
+      "from": "18",
+      "to": "37",
+      "score": -1,
+      "reason": "спор о таблетках для Миши"
+    },
+    {
+      "from": "37",
+      "to": "18",
+      "score": -1,
+      "reason": "«расскажи, как работает фармакология»"
+    },
+    {
+      "from": "37",
+      "to": "8",
+      "score": 1,
+      "reason": "«выписать таблеточек?» — участие"
+    },
+    {
+      "from": "23",
+      "to": "9",
+      "score": 1,
+      "reason": "«Оля не бей»"
+    },
+    {
+      "from": "9",
+      "to": "16",
+      "score": 1,
+      "reason": "«к Рыси збс»"
+    },
+    {
+      "from": "9",
+      "to": "10",
+      "score": 1,
+      "reason": "«с Ментом хорошие», «люблю»"
+    },
+    {
+      "from": "9",
+      "to": "27",
+      "score": -2,
+      "reason": "драка с Пикаловой на ДР и пурга про Немца"
+    },
+    {
+      "from": "9",
+      "to": "14",
+      "score": 1,
+      "reason": "советует Вархаммер"
+    },
+    {
+      "from": "14",
+      "to": "9",
+      "score": 1,
+      "reason": "обсуждали либидо и нандролон"
+    },
+    {
+      "from": "9",
+      "to": "24",
+      "score": 1,
+      "reason": "обсуждают еду"
+    },
+    {
+      "from": "9",
+      "to": "6",
+      "score": 1,
+      "reason": "хочет гулять с ней и Вал"
+    },
+    {
+      "from": "7",
+      "to": "9",
+      "score": 1,
+      "reason": "«давай дам контакт» — когда «никто не пишет»"
+    },
+    {
+      "from": "10",
+      "to": "7",
+      "score": 1,
+      "reason": "стихотворные подколы"
+    },
+    {
+      "from": "7",
+      "to": "10",
+      "score": 1,
+      "reason": "отвечает стихами"
+    },
+    {
+      "from": "16",
+      "to": "10",
+      "score": 1,
+      "reason": "«а я из-за тебя выебал двух»"
+    },
+    {
+      "from": "13",
+      "to": "12",
+      "score": 1,
+      "reason": "«есть только один король — и это не Артур»"
+    },
+    {
+      "from": "12",
+      "to": "13",
+      "score": 1,
+      "reason": "играет колдуна в его кампейне"
+    },
+    {
+      "from": "12",
+      "to": "28",
+      "score": -1,
+      "reason": "«лучше в баре набухаться», чем на её лекцию"
+    },
+    {
+      "from": "28",
+      "to": "12",
+      "score": 1,
+      "reason": "предложила себя в модераторы банов"
+    },
+    {
+      "from": "36",
+      "to": "12",
+      "score": -1,
+      "reason": "«в чём смысл этого чата?»"
+    },
+    {
+      "from": "12",
+      "to": "36",
+      "score": 1,
+      "reason": "говорили о Теософии"
+    },
+    {
+      "from": "12",
+      "to": "27",
+      "score": 1,
+      "reason": "репостнул котёнка",
+      "event": "kittens"
+    },
+    {
+      "from": "12",
+      "to": "1",
+      "score": -1,
+      "reason": "«обычно лучшие друзья куколдят»"
+    },
+    {
+      "from": "12",
+      "to": "17",
+      "score": -1,
+      "reason": "«как он заебал»"
+    },
+    {
+      "from": "8",
+      "to": "31",
+      "score": 1,
+      "reason": "вспомнил, как выгнали Сказку, — сочувствует",
+      "event": "forum-exile"
+    },
+    {
+      "from": "13",
+      "to": "23",
+      "score": 1,
+      "reason": "вёл по маршруту в темноте",
+      "event": "wednesdays"
+    },
+    {
+      "from": "13",
+      "to": "14",
+      "score": 1,
+      "reason": "Европа 80-х и искренние 90-е"
+    },
+    {
+      "from": "13",
+      "to": "31",
+      "score": 1,
+      "reason": "сам был в бане клуба НРИ",
+      "event": "forum-exile"
+    },
+    {
+      "from": "31",
+      "to": "14",
+      "score": 1,
+      "reason": "«Арапов — Мэддисон русской готики» — согласен",
+      "event": "forum-exile"
+    },
+    {
+      "from": "14",
+      "to": "18",
+      "score": 1,
+      "reason": "«многие притворяются глубокими» — сошлись"
+    },
+    {
+      "from": "18",
+      "to": "14",
+      "score": 1,
+      "reason": "сошлись на 90-х"
+    },
+    {
+      "from": "15",
+      "to": "38",
+      "score": 2,
+      "reason": "дублирует анонсы для Гриши"
+    },
+    {
+      "from": "38",
+      "to": "15",
+      "score": 2,
+      "reason": "пишет с её аккаунта"
+    },
+    {
+      "from": "32",
+      "to": "38",
+      "score": 1,
+      "reason": "подарила Woods in Fog"
+    },
+    {
+      "from": "15",
+      "to": "1",
+      "score": 1,
+      "reason": "поздравила с предложением"
+    },
+    {
+      "from": "15",
+      "to": "8",
+      "score": 1,
+      "reason": "сватает подругу-скорпиона"
+    },
+    {
+      "from": "16",
+      "to": "22",
+      "score": 1,
+      "reason": "отметил в кружке-косплее"
+    },
+    {
+      "from": "22",
+      "to": "16",
+      "score": 1,
+      "reason": "слушали «Нового пирата» на берегу"
+    },
+    {
+      "from": "16",
+      "to": "1",
+      "score": -1,
+      "reason": "«это временно» — про её брак"
+    },
+    {
+      "from": "18",
+      "to": "30",
+      "score": 1,
+      "reason": "зовёт «записаться» в смоленское ООО"
+    },
+    {
+      "from": "8",
+      "to": "18",
+      "score": 1,
+      "reason": "«один психолог уже принюхался»",
+      "event": "forest-fest"
+    },
+    {
+      "from": "19",
+      "to": "11",
+      "score": 1,
+      "reason": "«Лео подставил Славу» — вступилась"
+    },
+    {
+      "from": "19",
+      "to": "17",
+      "score": -1,
+      "reason": "«выкрутил слова»"
+    },
+    {
+      "from": "11",
+      "to": "17",
+      "score": -1,
+      "reason": "подставил его, выкрутив слова"
+    },
+    {
+      "from": "25",
+      "to": "1",
+      "score": -1,
+      "reason": "жалеет Влада: «пиздастрадает»"
+    },
+    {
+      "from": "7",
+      "to": "24",
+      "score": -1,
+      "reason": "«извращенец вошёл в чат»"
+    },
+    {
+      "from": "9",
+      "to": "26",
+      "score": 1,
+      "reason": "«нам готовь»"
+    },
+    {
+      "from": "26",
+      "to": "18",
+      "score": -1,
+      "reason": "дрался при ней с Амелией"
+    },
+    {
+      "from": "29",
+      "to": "3",
+      "score": -1,
+      "reason": "«даже мой Егор есть, а меня нет»",
+      "event": "tree-site"
+    },
+    {
+      "from": "4",
+      "to": "29",
+      "score": 1,
+      "reason": "угадал, что она на Кипре"
+    },
+    {
+      "from": "2",
+      "to": "29",
+      "score": 1,
+      "reason": "«Вике привет»"
+    },
+    {
+      "from": "33",
+      "to": "1",
+      "score": 1,
+      "reason": "соболезновала и дала контакты НКО"
+    },
+    {
+      "from": "1",
+      "to": "31",
+      "score": 1,
+      "reason": "«нас тут отовсюду выгнали»",
+      "event": "forum-exile"
+    }
+  ],
+  "bondPerks": [
+    {
+      "id": "together",
+      "label": "в отношениях",
+      "score": 3,
+      "text": "Живут вместе, пишут с одного аккаунта или открыто признаются в любви."
+    },
+    {
+      "id": "split-up",
+      "label": "разбежались",
+      "score": -1,
+      "text": "Были вместе в этом чате и разошлись, один из них ушёл или был удалён."
+    },
+    {
+      "id": "dm-block",
+      "label": "в блоке",
+      "score": -3,
+      "text": "Один заблокировал другого в личке без объяснений."
+    }
+  ],
+  "bonds": [
+    {
+      "a": "15",
+      "b": "38",
+      "perkId": "together"
+    },
+    {
+      "a": "9",
+      "b": "23",
+      "perkId": "together"
+    },
+    {
+      "a": "6",
+      "b": "17",
+      "perkId": "split-up"
+    },
+    {
+      "a": "45",
+      "b": "1",
+      "perkId": "dm-block"
+    },
+    {
+      "a": "45",
+      "b": "13",
+      "perkId": "dm-block"
+    },
+    {
+      "a": "45",
+      "b": "6",
+      "perkId": "dm-block"
+    },
+    {
+      "a": "45",
+      "b": "5",
+      "perkId": "dm-block"
+    }
+  ],
+  "notes": [
+    {
+      "a": "12",
+      "b": "44",
+      "from": "12",
+      "to": "44",
+      "text": "«Боб хуесосит все тусы»",
+      "score": -1
+    },
+    {
+      "a": "6",
+      "b": "17",
+      "from": "6",
+      "to": "17",
+      "text": "«Да хватит Лео обсирать»",
+      "score": 1
+    },
+    {
+      "a": "14",
+      "b": "31",
+      "from": "14",
+      "to": "31",
+      "text": "«собирай доказательства и отсуди 200 тысяч»",
+      "score": 1
+    },
+    {
+      "a": "4",
+      "b": "6",
+      "from": "4",
+      "to": "6",
+      "text": "«тебе тут больше рады»",
+      "score": 1
+    }
+  ]
+}
