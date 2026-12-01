@@ -1,5 +1,5 @@
 {
-  "actual_count": 46,
+  "actual_count": 45,
   "people": [
     {
       "id": "1",
@@ -910,19 +910,6 @@
         "masc",
         "lifts",
         "walker"
-      ],
-      "events": []
-    },
-    {
-      "id": "45",
-      "number": 45,
-      "name": "Даша Грим",
-      "aliases": [
-        "Даша"
-      ],
-      "traits": [
-        "she",
-        "ch-giver"
       ],
       "events": []
     },
@@ -2386,12 +2373,6 @@
     },
     {
       "from": "6",
-      "to": "45",
-      "score": 1,
-      "reason": "дважды извинялась перед ней"
-    },
-    {
-      "from": "6",
       "to": "28",
       "score": -1,
       "reason": "минус вайб после караоке"
@@ -3024,26 +3005,6 @@
       "a": "6",
       "b": "17",
       "perkId": "split-up"
-    },
-    {
-      "a": "45",
-      "b": "1",
-      "perkId": "dm-block"
-    },
-    {
-      "a": "45",
-      "b": "13",
-      "perkId": "dm-block"
-    },
-    {
-      "a": "45",
-      "b": "6",
-      "perkId": "dm-block"
-    },
-    {
-      "a": "45",
-      "b": "5",
-      "perkId": "dm-block"
     }
   ],
   "notes": [
