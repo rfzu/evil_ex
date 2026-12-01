@@ -24,7 +24,6 @@
         "snakes",
         "dark-joke",
         "leo-roast",
-        "dasha-ch",
         "province",
         "hosp",
         "grind",
@@ -186,7 +185,6 @@
         "igor-against",
         "fight-ok",
         "cancelled",
-        "dasha-ch",
         "kart-ch",
         "borsch",
         "dark-joke",
@@ -219,7 +217,6 @@
         "cupid",
         "igor-against",
         "no-fights",
-        "dasha-ch",
         "grind",
         "dota",
         "ex-friendly",
@@ -399,7 +396,6 @@
       ],
       "traits": [
         "masc",
-        "dasha-ch",
         "rpg-table",
         "walker"
       ],
@@ -1220,11 +1216,6 @@
       "text": "Требует доказательств, советует идти к юристу."
     },
     {
-      "id": "dasha-ch",
-      "label": "в ЧС у Даши",
-      "text": "Оказался в блоке у Даши Грим."
-    },
-    {
       "id": "ch-giver",
       "label": "ставит в ЧС",
       "text": "Блокирует людей, не объясняя причин."
@@ -1675,24 +1666,6 @@
       "to": "proof",
       "score": 1,
       "reason": "за честный суд"
-    },
-    {
-      "from": "dasha-ch",
-      "to": "dasha-ch",
-      "score": 1,
-      "reason": "клуб отвергнутых Дашей"
-    },
-    {
-      "from": "dasha-ch",
-      "to": "ch-giver",
-      "score": -1,
-      "reason": "блок без причины"
-    },
-    {
-      "from": "ch-giver",
-      "to": "dasha-ch",
-      "score": -1,
-      "reason": "занесла в блок"
     },
     {
       "from": "kart-ch",
