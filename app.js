@@ -1,13 +1,43 @@
 (function () {
-  fetch("data.json").then(function (response) {
-    if (!response.ok) throw new Error(String(response.status));
-    return response.json();
-  }).then(boot).catch(function () {
-    var count = document.getElementById("count");
-    if (count) count.textContent = "Не удалось загрузить данные";
+  var imageViewer = document.getElementById("image-viewer");
+  var viewerPhoto = document.getElementById("image-viewer-photo");
+  var imageOpener = null;
+
+  function openEventImage(item, opener) {
+    imageOpener = opener;
+    document.getElementById("image-viewer-title").textContent = item.label;
+    viewerPhoto.src = item.image;
+    viewerPhoto.alt = item.imageAlt || "Иллюстрация события «" + item.label + "»";
+    imageViewer.showModal();
+  }
+  document.getElementById("image-viewer-close").addEventListener("click", function () { imageViewer.close(); });
+  imageViewer.addEventListener("click", function (event) {
+    if (event.target === imageViewer || event.target.id === "image-viewer-stage") imageViewer.close();
+  });
+  imageViewer.addEventListener("close", function () {
+    viewerPhoto.removeAttribute("src");
+    if (imageOpener && imageOpener.isConnected) imageOpener.focus({ preventScroll: true });
+    imageOpener = null;
   });
 
+  function loadError() {
+    var status = document.getElementById("load-state");
+    status.replaceChildren(document.createTextNode("Не удалось загрузить карту. "));
+    var retry = document.createElement("button");
+    retry.type = "button";
+    retry.className = "ghost";
+    retry.textContent = "Повторить";
+    retry.addEventListener("click", function () { window.location.reload(); });
+    status.appendChild(retry);
+    status.hidden = false;
+  }
+  fetch("data.json", { cache: "no-cache" }).then(function (response) {
+    if (!response.ok) throw new Error(String(response.status));
+    return response.json();
+  }).then(boot).catch(loadError);
+
   function boot(data) {
+  if (!window.vis) throw new Error("Graph library unavailable");
   var people = data.people;
   var byId = {};
   var traitById = {};
@@ -26,7 +56,7 @@
   var layoutQuery = window.matchMedia("(max-width: 800px)");
 
   function positionsKey() {
-    return layoutQuery.matches ? "evil-exes-positions-mobile-v1" : "evil-exes-positions-v1";
+    return layoutQuery.matches ? "evil-ex-positions-mobile-v6" : "evil-ex-positions-v8";
   }
 
   function readPositions() {
@@ -55,19 +85,105 @@
     edges: {
       arrows: { to: { enabled: true, scaleFactor: 0.55 } },
       smooth: { type: "curvedCW", roundness: 0.18 },
-      font: { color: "#f4f7fb", size: 12, strokeWidth: 4, strokeColor: "#0b1220", face: "Segoe UI" }
+      font: { color: "#f4f7fb", size: 12, strokeWidth: 4, strokeColor: "#111820", face: "Segoe UI" }
     }
   });
   network.fit({ animation: false });
 
   var selectedId = null;
   var view = { type: "empty" };
+  var lastHighlightKey = "";
+  var selectionGraphCache = {};
   var catalogTab = "traits";
   var detailFrom = "person";
   var edgeFilter = "all";
   var relationTab = "out";
   var showWeak = document.getElementById("show-weak");
   var popularOnly = document.getElementById("popular-only");
+  var selectedOnly = document.getElementById("selected-only");
+  var search = document.getElementById("people-search");
+  var results = document.getElementById("search-results");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var panelOpener = null;
+
+  function closeSearch() {
+    results.hidden = true;
+    search.setAttribute("aria-expanded", "false");
+  }
+  function searchPeople() {
+    var query = search.value.trim().toLocaleLowerCase("ru");
+    results.replaceChildren();
+    if (!query) { closeSearch(); return; }
+    var matches = people.filter(function (person) {
+      return [person.name].concat(person.aliases || []).join(" ").toLocaleLowerCase("ru").includes(query);
+    });
+    matches.slice(0, 8).forEach(function (person) {
+      var button = ownerRow(person);
+      button.addEventListener("click", function () {
+        // A search result must remain visible even with the popularity filter on.
+        popularOnly.checked = false;
+        choose(person.id, true);
+        search.value = person.name;
+        closeSearch();
+        document.querySelector("#card [data-close]").focus();
+      });
+      results.appendChild(button);
+    });
+    if (!matches.length) addText(results, "Никого не нашли. Попробуйте имя или псевдоним.", "empty");
+    results.hidden = false;
+    search.setAttribute("aria-expanded", "true");
+  }
+  search.addEventListener("input", searchPeople);
+  search.addEventListener("click", searchPeople);
+  search.addEventListener("keydown", function (event) {
+    if (event.key === "ArrowDown") {
+      if (results.hidden) searchPeople();
+      var first = results.querySelector("button");
+      if (first) { event.preventDefault(); first.focus(); }
+    }
+    if (event.key === "Enter") {
+      var match = results.querySelector("button");
+      if (match) { event.preventDefault(); match.click(); }
+    }
+  });
+  results.addEventListener("keydown", function (event) {
+    var buttons = Array.from(results.querySelectorAll("button"));
+    var index = buttons.indexOf(document.activeElement);
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      var next = index + (event.key === "ArrowDown" ? 1 : -1);
+      if (next < 0) search.focus();
+      else buttons[Math.min(next, buttons.length - 1)].focus();
+    }
+  });
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".people-search")) closeSearch();
+  });
+  document.getElementById("zoom-in").addEventListener("click", function () { zoomMap(1.25); });
+  document.getElementById("zoom-out").addEventListener("click", function () { zoomMap(0.8); });
+  document.getElementById("fit-all").addEventListener("click", refit);
+  selectedOnly.addEventListener("change", paintEdges);
+  function zoomMap(factor) {
+    network.moveTo({ scale: Math.max(0.1, Math.min(3, network.getScale() * factor)), animation: reduceMotion.matches ? false : { duration: 180 } });
+  }
+  document.addEventListener("keydown", function (event) {
+    if (imageViewer.open) return;
+    if (event.key !== "Escape") return;
+    if (!results.hidden) { closeSearch(); search.focus(); return; }
+    if (document.body.classList.contains("filters-open")) { setFiltersOpen(false); mapFilters.focus(); return; }
+    if (view.type !== "empty" && view.type !== "catalog" || narrow.matches && view.type === "catalog") {
+      restView();
+      network.unselectAll();
+      paintSelection();
+      paintEdges();
+      paint();
+      restorePanelFocus();
+    }
+  });
+  function restorePanelFocus() {
+    if (panelOpener && panelOpener.isConnected) panelOpener.focus();
+    else search.focus();
+  }
 
   network.on("click", function (params) {
     if (!params.nodes.length) return;
@@ -89,6 +205,7 @@
     button.addEventListener("click", function () {
       edgeFilter = button.getAttribute("data-filter");
       document.querySelectorAll(".pill[data-filter]").forEach(function (item) { item.classList.toggle("on", item === button); });
+      document.querySelectorAll(".pill[data-filter]").forEach(function (item) { item.setAttribute("aria-pressed", item === button ? "true" : "false"); });
       paintEdges();
       paint();
     });
@@ -123,6 +240,7 @@
   function setPanel(open) {
     var show = open && narrow.matches && view.type !== "empty";
     document.body.classList.toggle("panel-open", show);
+    if (!show) document.body.classList.remove("panel-expanded");
     panelToggle.setAttribute("aria-expanded", show ? "true" : "false");
     panelScrim.hidden = true;
   }
@@ -133,6 +251,7 @@
     showWeak.checked = true;
     document.querySelectorAll(".pill[data-filter]").forEach(function (item) {
       item.classList.toggle("on", item.getAttribute("data-filter") === "all");
+      item.setAttribute("aria-pressed", item.getAttribute("data-filter") === "all" ? "true" : "false");
     });
   }
 
@@ -198,17 +317,25 @@
   paintEdges();
   paint();
   loadPhotos();
+  document.getElementById("load-state").hidden = true;
+  document.querySelectorAll(".pill[data-filter]").forEach(function (item) { item.setAttribute("aria-pressed", item.classList.contains("on") ? "true" : "false"); });
 
   function choose(id, focus) {
+    if (!document.getElementById("card").contains(document.activeElement)) panelOpener = document.activeElement;
     selectedId = id;
     view = { type: "person", id: id };
     relationTab = "out";
     paintSelection();
     paintEdges();
     network.selectNodes([id]);
-    if (focus) network.focus(id, { scale: 1.15, animation: { duration: 180 } });
+    if (focus) network.focus(id, {
+      scale: narrow.matches ? 0.85 : 1.15,
+      offset: { x: 0, y: narrow.matches ? -window.innerHeight * 0.275 : 0 },
+      animation: reduceMotion.matches ? false : { duration: 180 }
+    });
     setPanel(true);
     paint();
+    document.getElementById("card").scrollTop = 0;
   }
 
   function hasTrait(person, traitId) {
@@ -223,22 +350,24 @@
     return person.traits.slice();
   }
 
-  function contributions(fromId, toId) {
+  function contributions(fromId, toId, scope) {
     if (fromId === toId) return [];
     var list = [];
     var viewer = byId[fromId];
     var subject = byId[toId];
-    applyRules(data.traitRules, hasTrait, "trait");
-    applyRules(data.eventRules || [], hasEvent, "event");
+    if (!scope || scope.type === "trait") applyRules(data.traitRules, hasTrait, "trait");
+    if (!scope || scope.type === "event") applyRules(data.eventRules || [], hasEvent, "event");
     data.pairs.forEach(function (pair) {
-      if (pair.from === fromId && pair.to === toId) list.push({ score: pair.score, reason: pair.reason, kind: "pair" });
+      if ((!scope || pair[scope.type] === scope.id) && pair.from === fromId && pair.to === toId) list.push({ score: pair.score, reason: pair.reason, kind: "pair" });
     });
     data.bonds.forEach(function (bond) {
+      if (scope) return;
       var match = (bond.a === fromId && bond.b === toId) || (bond.b === fromId && bond.a === toId);
       if (!match) return;
       list.push({ score: bondPerkById[bond.perkId].score, reason: bondPerkById[bond.perkId].label, kind: "bond" });
     });
     (data.notes || []).forEach(function (note) {
+      if (scope && note[scope.type] !== scope.id) return;
       var directed = note.from && note.to;
       var match = directed ? note.from === fromId && note.to === toId : (note.a === fromId && note.b === toId) || (note.b === fromId && note.a === toId);
       if (!match || !note.score) return;
@@ -248,6 +377,12 @@
 
     function applyRules(rules, has, kind) {
       rules.forEach(function (rule) {
+        if (scope) {
+          var involved = [rule.from, rule.to].concat(rule.fromAlso || [], rule.fromAlsoLacks || [], rule.alsoHas || [], rule.alsoLacks || []);
+          var trait = scope.type === "trait" && traitById[scope.id];
+          var named = trait && rule.toWord && trait.label.toLowerCase().indexOf(String(rule.toWord).toLowerCase()) !== -1;
+          if (involved.indexOf(scope.id) === -1 && !named) return;
+        }
         if (rule.fromAll) {
           if (!has(subject, rule.to)) return;
           list.push({ score: rule.score, reason: rule.reason, kind: kind });
@@ -341,6 +476,17 @@
       var band = !score || !maxWeight ? 0 : 1 + Math.min(4, Math.floor(((score - 1) / maxWeight) * 5));
       bands[band].push(person);
     });
+    // Keep a shared top row even when the highest weight band has one person.
+    var topBand = bands.length - 1;
+    while (topBand > 0 && !bands[topBand].length) topBand -= 1;
+    for (var lower = topBand - 1; lower >= 0 && bands[topBand].length < 4; lower -= 1) {
+      bands[lower].sort(function (a, b) {
+        return rankWeight(b) - rankWeight(a) || a.name.localeCompare(b.name, "ru");
+      });
+      while (bands[lower].length && bands[topBand].length < 4) {
+        bands[topBand].push(bands[lower].shift());
+      }
+    }
     var y = 0;
     var placed = false;
     for (var band = bands.length - 1; band >= 0; band -= 1) {
@@ -367,7 +513,7 @@
     });
     var y = 0;
     var index = 0;
-    var rowSize = 3;
+    var rowSize = 4;
     while (index < ordered.length) {
       var row = ordered.slice(index, index + rowSize);
       placeRow(row, y, 168);
@@ -378,30 +524,37 @@
   }
 
   function nodeOptions(person, selected) {
+    var group = groupHighlightActive();
+    var highlighted = group && matchesHighlight(person);
     return {
       id: person.id,
       label: person.initials,
       title: person.name,
       x: person.x,
       y: person.y,
-      size: selected ? Math.round(nodeSize(person) * 1.2) : nodeSize(person),
-      color: { background: selected ? "#e39a3a" : person.color, border: "transparent" },
+      size: highlighted || selected && !group ? Math.round(nodeSize(person) * 1.2) : nodeSize(person),
+      color: { background: selected ? "#edf2f5" : person.color, border: "transparent" },
       font: { color: "#ffffff", size: selected ? 16 : 12 },
-      opacity: selectedId && !selected ? 0.55 : 1,
-      hidden: !!(popularOnly && popularOnly.checked && !strongCount(person))
+      opacity: group ? 1 : selectedId && !selected ? 0.55 : 1,
+      hidden: !!(popularOnly && popularOnly.checked && !strongCount(person) && !highlighted)
     };
   }
 
   function drawPerson(props) {
     var ctx = props.ctx;
     var radius = props.style.size || 18;
-    var selected = props.state.selected || (selectedId && props.id === selectedId);
+    var group = groupHighlightActive();
+    var selected = !group && (props.state.selected || (selectedId && props.id === selectedId));
     var person = byId[props.id];
+    var highlighted = group && matchesHighlight(person);
+    var accent = view && view.type === "event" ? "#e3bd7e" : "#b7a4e5";
     return {
       drawNode: function () {
+        ctx.save();
+        if (group && !highlighted) ctx.globalAlpha *= 0.18;
         if (selected) {
-          ctx.shadowColor = "rgba(227, 154, 58, 0.85)";
-          ctx.shadowBlur = 28;
+          ctx.shadowColor = "rgba(237, 242, 245, 0.4)";
+          ctx.shadowBlur = 12;
         }
         ctx.beginPath();
         ctx.arc(props.x, props.y, radius, 0, Math.PI * 2);
@@ -417,7 +570,7 @@
           ctx.drawImage(person._image, props.x - w / 2, props.y - h / 2, w, h);
           ctx.restore();
         } else {
-          ctx.fillStyle = selected ? "#e39a3a" : person.color;
+          ctx.fillStyle = selected ? "#edf2f5" : person.color;
           ctx.fill();
           ctx.shadowBlur = 0;
           ctx.fillStyle = "#ffffff";
@@ -429,16 +582,28 @@
         if (selected) {
           ctx.shadowBlur = 0;
           ctx.lineWidth = 3;
-          ctx.strokeStyle = "#e39a3a";
+          ctx.strokeStyle = "#edf2f5";
           ctx.stroke();
         }
+        if (highlighted) {
+          ctx.shadowBlur = 0;
+          ctx.beginPath();
+          ctx.arc(props.x, props.y, radius + 5, 0, Math.PI * 2);
+          ctx.strokeStyle = accent;
+          ctx.lineWidth = 3;
+          ctx.stroke();
+        }
+        ctx.restore();
       },
       drawExternalLabel: function () {
+        ctx.save();
+        if (group && !highlighted) ctx.globalAlpha *= 0.18;
         ctx.font = "12px Segoe UI";
-        ctx.fillStyle = selected ? "#ffffff" : "rgba(231,238,248,0.82)";
+        ctx.fillStyle = highlighted ? accent : selected ? "#ffffff" : "rgba(231,238,248,0.82)";
         ctx.textAlign = "center";
         ctx.textBaseline = "top";
         ctx.fillText(shortName(person.name), props.x, props.y + radius + 6);
+        ctx.restore();
       },
       nodeDimensions: { width: radius * 2, height: radius * 2 }
     };
@@ -460,16 +625,61 @@
 
   function edgeColor(level) {
     var kind = kindOf(level);
-    if (kind === "friend") return "#3dde9a";
-    if (kind === "like") return "#9b7bff";
-    return "#ff8d42";
+    if (kind === "friend") return "#48b58a";
+    if (kind === "like") return "#a79be0";
+    return "#e99764";
   }
 
   function structural(parts) {
     return parts.some(function (part) { return part.kind === "pair" || part.kind === "bond"; });
   }
 
+  function groupHighlightActive() {
+    return !!view && (view.type === "trait" || view.type === "event");
+  }
+
+  function matchesHighlight(person) {
+    if (!groupHighlightActive()) return false;
+    var owns = view.type === "trait" ? hasTrait(person, view.id) : hasEvent(person, view.id);
+    return owns || !!selectionGraph(view.type, view.id).people[person.id];
+  }
+
+  function selectionGraph(type, id) {
+    var key = type + ":" + id;
+    if (selectionGraphCache[key]) return selectionGraphCache[key];
+    var graph = { edges: [], people: {} };
+    people.forEach(function (from) {
+      people.forEach(function (to) {
+        var parts = contributions(from.id, to.id, { type: type, id: id });
+        if (!parts.length) return;
+        graph.people[from.id] = true;
+        graph.people[to.id] = true;
+        var score = parts.reduce(function (sum, part) { return sum + part.score; }, 0);
+        if (!score) return;
+        var color = edgeColor(score);
+        graph.edges.push({
+          id: from.id + ">" + to.id,
+          from: from.id,
+          to: to.id,
+          width: 2.6,
+          font: { size: 18 },
+          scaling: { label: { drawThreshold: 0 } },
+          color: { color: color, highlight: color, hover: color, opacity: 1 },
+          label: signed(score),
+          title: from.name + " → " + to.name + ": " + signed(score) + "\n" + parts.map(function (part) { return part.reason + " " + signed(part.score); }).join("\n")
+        });
+      });
+    });
+    selectionGraphCache[key] = graph;
+    return graph;
+  }
+
   function paintEdges() {
+    if (groupHighlightActive()) {
+      edges.clear();
+      edges.add(selectionGraph(view.type, view.id).edges);
+      return;
+    }
     var next = [];
     people.forEach(function (from) {
       people.forEach(function (to) {
@@ -478,7 +688,9 @@
         if (popularOnly.checked && (!strongCount(from) || !strongCount(to))) return;
         var strong = Math.abs(rel.level) >= 3;
         if (!strong && !showWeak.checked) return;
-        var touches = selectedId && (from.id === selectedId || to.id === selectedId);
+        var group = groupHighlightActive();
+        var touches = !group && selectedId && (from.id === selectedId || to.id === selectedId);
+        if (!group && selectedOnly.checked && selectedId && !touches) return;
         var solid = structural(rel.parts);
         if (!strong && !touches && !solid) return;
         var color = edgeColor(rel.level);
@@ -487,7 +699,7 @@
           from: from.id,
           to: to.id,
           width: strong ? (touches ? 5 : 3.6) : (touches ? 1.3 : 0.7),
-          color: { color: color, highlight: color, hover: color, opacity: touches || !selectedId ? 1 : 0.18 },
+          color: { color: color, highlight: color, hover: color, opacity: group ? 0.08 : touches || !selectedId ? 1 : 0.18 },
           label: touches && (Math.abs(rel.level) >= 2 || edgeFilter !== "all") ? signed(rel.level) : "",
           title: from.name + " → " + to.name + ": " + signed(rel.level)
         });
@@ -503,6 +715,10 @@
 
   function paint() {
     var card = document.getElementById("card");
+    selectedOnly.disabled = !selectedId;
+    var active = card.contains(document.activeElement) ? document.activeElement : null;
+    var activeAttr = active && ["data-tab", "data-catalog-tab", "data-expand-panel"].find(function (attr) { return active.hasAttribute(attr); });
+    var activeValue = activeAttr && active.getAttribute(activeAttr);
     card.replaceChildren();
     if (view.type === "trait") paintTrait(card, traitById[view.id]);
     else if (view.type === "event") paintEvent(card, eventById[view.id]);
@@ -511,6 +727,30 @@
     else if (view.type === "catalog") paintCatalog(card);
     else paintEmpty(card);
     setPanel(view.type !== "empty");
+    syncGroupHighlight();
+    if (active) {
+      var replacement = activeAttr ? card.querySelector("[" + activeAttr + "=\"" + activeValue + "\"]") : card.querySelector("button");
+      if (replacement) replacement.focus();
+    }
+  }
+
+  function syncGroupHighlight() {
+    var active = groupHighlightActive();
+    var key = active ? view.type + ":" + view.id : "";
+    var status = document.getElementById("graph-highlight");
+    status.hidden = !active;
+    if (active) {
+      var item = view.type === "trait" ? traitById[view.id] : eventById[view.id];
+      var count = people.filter(matchesHighlight).length;
+      status.textContent = item.label + " · " + count + " из " + people.length;
+      status.classList.toggle("is-event", view.type === "event");
+    }
+    if (key !== lastHighlightKey) {
+      lastHighlightKey = key;
+      paintSelection();
+      paintEdges();
+      network.redraw();
+    }
   }
 
   function restView() {
@@ -520,6 +760,7 @@
   }
 
   function showCatalog() {
+    if (!document.getElementById("card").contains(document.activeElement)) panelOpener = document.activeElement;
     selectedId = null;
     detailFrom = "catalog";
     view = { type: "catalog" };
@@ -551,9 +792,17 @@
   function paintPerson(card, person) {
     var top = document.createElement("div");
     top.className = "panel-top";
-    top.appendChild(document.createTextNode("ПРОФИЛЬ УЧАСТНИКА"));
+    top.appendChild(document.createTextNode("Участник"));
     var actions = document.createElement("div");
     actions.className = "panel-actions";
+    var expand = document.createElement("button");
+    expand.type = "button";
+    expand.className = "icon-btn expand-panel";
+    expand.setAttribute("data-expand-panel", "1");
+    expand.setAttribute("aria-expanded", document.body.classList.contains("panel-expanded") ? "true" : "false");
+    expand.setAttribute("aria-label", "Развернуть или свернуть карточку");
+    expand.textContent = "↕";
+    actions.appendChild(expand);
     actions.appendChild(catalogButton());
     actions.appendChild(closeButton());
     top.appendChild(actions);
@@ -641,8 +890,8 @@
 
     var tabs = document.createElement("div");
     tabs.className = "tabs";
-    tabs.appendChild(tabButton("Как видит", "out"));
-    tabs.appendChild(tabButton("Кто как видит", "in"));
+    tabs.appendChild(tabButton("Его отношение", "out"));
+    tabs.appendChild(tabButton("Отношение к нему", "in"));
     card.appendChild(tabs);
     var list = document.createElement("div");
     list.className = "rel-list";
@@ -655,6 +904,7 @@
     button.type = "button";
     button.textContent = text;
     button.setAttribute("data-tab", id);
+    button.setAttribute("aria-pressed", relationTab === id ? "true" : "false");
     if (relationTab === id) button.className = "on";
     return button;
   }
@@ -704,7 +954,13 @@
   function paintTrait(card, trait) {
     card.appendChild(panelHeader("ОСОБЕННОСТЬ"));
     card.appendChild(backButton());
-    addHeading(card, trait.label);
+    var title = document.createElement("div");
+    title.className = "trait-heading";
+    title.appendChild(TraitIcons.create(trait.id));
+    var heading = document.createElement("h2");
+    heading.textContent = trait.label;
+    title.appendChild(heading);
+    card.appendChild(title);
     addText(card, trait.text);
     addHeading(card, "Как влияет");
     var rules = data.traitRules.filter(function (rule) {
@@ -737,6 +993,28 @@
     card.appendChild(panelHeader("СОБЫТИЕ"));
     card.appendChild(backButton());
     addHeading(card, item.label);
+    if (item.image) {
+      var figure = document.createElement("figure");
+      figure.className = "event-illustration";
+      var picture = document.createElement("img");
+      picture.src = item.image;
+      picture.alt = item.imageAlt || "Иллюстрация события «" + item.label + "»";
+      picture.decoding = "async";
+      var open = document.createElement("button");
+      open.type = "button";
+      open.className = "event-image-open";
+      open.setAttribute("data-open-image", item.id);
+      open.setAttribute("aria-label", "Развернуть фото события «" + item.label + "»");
+      open.setAttribute("aria-haspopup", "dialog");
+      open.appendChild(picture);
+      var hint = document.createElement("span");
+      hint.className = "event-image-hint";
+      hint.setAttribute("aria-hidden", "true");
+      hint.textContent = "На весь экран ⤢";
+      open.appendChild(hint);
+      figure.appendChild(open);
+      card.appendChild(figure);
+    }
     addText(card, item.text);
     addHeading(card, "Как влияет");
     var rules = (data.eventRules || []).filter(function (rule) {
@@ -782,7 +1060,7 @@
   function panelHeader(label) {
     var top = document.createElement("div");
     top.className = "panel-top";
-    top.appendChild(document.createTextNode(label));
+    top.appendChild(document.createTextNode(label.charAt(0) + label.slice(1).toLocaleLowerCase("ru")));
     var actions = document.createElement("div");
     actions.className = "panel-actions";
     actions.appendChild(closeButton());
@@ -813,7 +1091,7 @@
   function paintCatalog(card) {
     var top = document.createElement("div");
     top.className = "panel-top";
-    top.appendChild(document.createTextNode("КАТАЛОГ"));
+    top.appendChild(document.createTextNode("Каталог"));
     if (narrow.matches) {
       var actions = document.createElement("div");
       actions.className = "panel-actions";
@@ -821,6 +1099,7 @@
       top.appendChild(actions);
     }
     card.appendChild(top);
+    addHeading(card, "Особенности и события");
     var tabs = document.createElement("div");
     tabs.className = "tabs";
     tabs.appendChild(catalogTabButton("Особенности", "traits"));
@@ -828,7 +1107,7 @@
     card.appendChild(tabs);
     var list = document.createElement("div");
     list.className = "rel-list";
-    var source = catalogTab === "events" ? data.events : data.traits;
+    var source = catalogTab === "events" ? (data.events || []) : data.traits;
     source.slice().sort(function (a, b) { return a.label.localeCompare(b.label, "ru"); }).forEach(function (item) {
       list.appendChild(catalogRow(item));
     });
@@ -840,6 +1119,7 @@
     button.type = "button";
     button.textContent = text;
     button.setAttribute("data-catalog-tab", id);
+    button.setAttribute("aria-pressed", catalogTab === id ? "true" : "false");
     if (catalogTab === id) button.className = "on";
     return button;
   }
@@ -849,6 +1129,10 @@
     button.type = "button";
     button.className = "rel catalog-row";
     button.setAttribute(catalogTab === "events" ? "data-event" : "data-trait", item.id);
+    if (catalogTab === "traits") {
+      button.classList.add("has-trait-icon");
+      button.appendChild(TraitIcons.create(item.id));
+    }
     var name = document.createElement("b");
     name.textContent = item.label;
     var count = document.createElement("span");
@@ -938,6 +1222,16 @@
   }
 
   function onCardClick(event) {
+    var imageButton = event.target.closest("[data-open-image]");
+    if (imageButton) {
+      openEventImage(eventById[imageButton.getAttribute("data-open-image")], imageButton);
+      return;
+    }
+    if (event.target.closest("[data-expand-panel]")) {
+      var expanded = document.body.classList.toggle("panel-expanded");
+      event.target.closest("button").setAttribute("aria-expanded", expanded ? "true" : "false");
+      return;
+    }
     if (event.target.closest("[data-dismiss]")) {
       setPanel(false);
       return;
@@ -948,6 +1242,7 @@
       paintSelection();
       paintEdges();
       paint();
+      restorePanelFocus();
       return;
     }
     if (event.target.closest("[data-catalog]")) {
@@ -1012,7 +1307,10 @@
     button.type = "button";
     button.className = "chip";
     Object.keys(attrs).forEach(function (key) { button.setAttribute(key, attrs[key]); });
-    button.textContent = text;
+    if (attrs["data-trait"]) button.appendChild(TraitIcons.create(attrs["data-trait"]));
+    var label = document.createElement("span");
+    label.textContent = text;
+    button.appendChild(label);
     return button;
   }
 
